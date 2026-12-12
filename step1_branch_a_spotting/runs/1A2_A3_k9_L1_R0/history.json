@@ -1,0 +1,34 @@
+{
+  "exp_id": "1A2_A3_k9_L1_R0",
+  "arch_name": "A3_k9",
+  "loss_name": "L1_WCE",
+  "radius": 0,
+  "lr": 0.0003,
+  "wd": 0.01,
+  "completed": false,
+  "best_epoch": 1,
+  "best_val_score": 0.1436906943026735,
+  "best_val_a_mAP": 0.1436906943026735,
+  "best_val_f1_30s": 0.5123816932451705,
+  "best_val_spg": 89.8695652173913,
+  "best_probe_th": 0.08,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4518632012491043,
+      "val_W_nms": 30.0,
+      "val_nms_mode": "actionness",
+      "val_thresh": 0.08,
+      "val_F1_30s": 0.5123816932451705,
+      "val_Prec_30s": 0.4779874213836478,
+      "val_Rec_30s": 0.5521095278010617,
+      "val_F1_5s": 0.15234020484895633,
+      "val_spots_per_game": 89.8695652173913,
+      "val_total_spots": 8268.0,
+      "val_a_mAP": 0.1436906943026735,
+      "val_a_mAP_30": 0.14630340469088104,
+      "val_a_mAP_tight": 0.02724170290703836,
+      "time_s": 38.52353239059448
+    }
+  ]
+}
