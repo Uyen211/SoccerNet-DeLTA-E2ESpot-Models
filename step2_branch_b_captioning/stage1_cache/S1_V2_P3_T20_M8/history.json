@@ -1,7 +1,7 @@
 {
   "cache_id": "S1_V2_P3_T20_M8",
   "completed": false,
-  "best_val_loss": 3.269957293357168,
+  "best_val_loss": 3.2664188870361874,
   "epochs": [
     {
       "epoch": 1,
@@ -37,6 +37,13 @@
       "val_total_loss": 3.269957293357168,
       "val_cls_loss": 0.5716835027560592,
       "val_acc": 0.8025984911986589
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.1318812607260655,
+      "val_total_loss": 3.2664188870361874,
+      "val_cls_loss": 0.5719935819506645,
+      "val_acc": 0.8017602682313495
     }
   ]
 }
