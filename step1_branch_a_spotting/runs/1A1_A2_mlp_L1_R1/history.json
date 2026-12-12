@@ -6,11 +6,11 @@
   "lr": 0.0003,
   "wd": 0.01,
   "completed": false,
-  "best_epoch": 10,
-  "best_val_score": 0.1740019739078851,
-  "best_val_a_mAP": 0.1740019739078851,
-  "best_val_f1_30s": 0.5326113116726836,
-  "best_val_spg": 102.84782608695652,
+  "best_epoch": 12,
+  "best_val_score": 0.18127777940425116,
+  "best_val_a_mAP": 0.18127777940425116,
+  "best_val_f1_30s": 0.5315958352432716,
+  "best_val_spg": 88.18478260869566,
   "best_probe_th": 0.2,
   "epochs": [
     {
@@ -199,6 +199,23 @@
       "val_a_mAP_30": 0.1762636915666746,
       "val_a_mAP_tight": 0.02563558094200214,
       "time_s": 38.563361167907715
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.4587791704214536,
+      "val_W_nms": 30.0,
+      "val_nms_mode": "actionness",
+      "val_thresh": 0.2,
+      "val_F1_30s": 0.5315958352432716,
+      "val_Prec_30s": 0.5003081474177247,
+      "val_Rec_30s": 0.5670578373847444,
+      "val_F1_5s": 0.1523148451312946,
+      "val_spots_per_game": 88.18478260869566,
+      "val_total_spots": 8113.0,
+      "val_a_mAP": 0.18127777940425116,
+      "val_a_mAP_30": 0.1882692136909294,
+      "val_a_mAP_tight": 0.02861824024715794,
+      "time_s": 38.69967842102051
     }
   ]
 }
