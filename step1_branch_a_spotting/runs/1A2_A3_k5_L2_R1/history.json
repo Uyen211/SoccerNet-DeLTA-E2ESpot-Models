@@ -1,0 +1,34 @@
+{
+  "exp_id": "1A2_A3_k5_L2_R1",
+  "arch_name": "A3_k5",
+  "loss_name": "L2_Focal",
+  "radius": 1,
+  "lr": 0.0008,
+  "wd": 0.01,
+  "completed": false,
+  "best_epoch": 1,
+  "best_val_score": 0.14504035428213644,
+  "best_val_a_mAP": 0.14504035428213644,
+  "best_val_f1_30s": 0.47003549801628736,
+  "best_val_spg": 130.41304347826087,
+  "best_probe_th": 0.25,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.060320584311221656,
+      "val_W_nms": 30.0,
+      "val_nms_mode": "actionness",
+      "val_thresh": 0.25,
+      "val_F1_30s": 0.47003549801628736,
+      "val_Prec_30s": 0.3752292048674779,
+      "val_Rec_30s": 0.628946633137748,
+      "val_F1_5s": 0.13217790770515764,
+      "val_spots_per_game": 130.41304347826087,
+      "val_total_spots": 11998.0,
+      "val_a_mAP": 0.14504035428213644,
+      "val_a_mAP_30": 0.14939420083996513,
+      "val_a_mAP_tight": 0.022105633998134186,
+      "time_s": 40.58034110069275
+    }
+  ]
+}
