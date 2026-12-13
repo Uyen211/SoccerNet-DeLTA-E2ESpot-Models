@@ -1,0 +1,22 @@
+{
+  "combo_id": "Final_A__branch_b_c2__D2",
+  "prompt_mode": "C2",
+  "decode_mode": "D2",
+  "n_captions": 9921,
+  "SODA_c": 0.11146600860020797,
+  "SODA_METEOR_f1": 0.11146600860020797,
+  "SODA_Bleu_4_f1": 0.10851488399832561,
+  "SODA_ROUGE_L_f1": 0.17074423256526727,
+  "CIDEr": 0.34851078894853815,
+  "METEOR": 0.23442013216729207,
+  "Bleu_4": 0.23167818855700212,
+  "ROUGE_L": 0.31884548843228905,
+  "Precision": 0.6972961302257082,
+  "Recall": 0.7949919578106733,
+  "Distinct_1": 0.005205146928223244,
+  "Distinct_2": 0.0162583068327428,
+  "Max_Rep_Rate": 0.058260256022578366,
+  "Unique_Captions": 653,
+  "Trunc_Rate": 0.0,
+  "Distinct_2_per_match": 0.4015193745331181
+}
