@@ -1,7 +1,7 @@
 {
   "completed": false,
-  "best_ep": 2,
-  "best_val_loss": 2.711688676050731,
+  "best_ep": 3,
+  "best_val_loss": 2.6440076615129198,
   "epochs": [
     {
       "epoch": 1,
@@ -13,6 +13,12 @@
       "epoch": 2,
       "train_loss": 2.628409337559971,
       "val_loss": 2.711688676050731,
+      "lr": 0.0001
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.4528560142633746,
+      "val_loss": 2.6440076615129198,
       "lr": 0.0001
     }
   ]
