@@ -1,7 +1,7 @@
 {
   "completed": false,
-  "best_ep": 1,
-  "best_val_a_mAP": 0.14867797627755552,
+  "best_ep": 2,
+  "best_val_a_mAP": 0.1608324905815047,
   "epochs": [
     {
       "epoch": 1,
@@ -20,6 +20,24 @@
       "val_a_mAP_30": 0.1518460966778659,
       "val_a_mAP_tight": 0.02604790835163203,
       "time_s": 45.16665506362915
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5070131472670115,
+      "lr": 0.0003,
+      "val_W_nms": 30,
+      "val_nms_mode": "actionness",
+      "val_thresh": 0.25,
+      "val_F1_30s": 0.5131320802480855,
+      "val_Prec_30s": 0.4690500983454819,
+      "val_Rec_30s": 0.5663593182453199,
+      "val_F1_5s": 0.15138282387190685,
+      "val_spots_per_game": 93.94565217391305,
+      "val_total_spots": 8643,
+      "val_a_mAP": 0.1608324905815047,
+      "val_a_mAP_30": 0.16290824262999937,
+      "val_a_mAP_tight": 0.03703420033158864,
+      "time_s": 35.82801556587219
     }
   ]
 }
