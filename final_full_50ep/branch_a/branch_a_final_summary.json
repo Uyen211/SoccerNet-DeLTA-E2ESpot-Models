@@ -1,0 +1,38 @@
+{
+  "completed": true,
+  "arch": "A3_k9",
+  "max_epochs": 50,
+  "patience": 20,
+  "best_epoch": 13,
+  "W_nms": 30,
+  "thresh": 0.3,
+  "nms_mode": "fg_actionness",
+  "val_metrics": {
+    "W_nms": 30,
+    "nms_mode": "fg_actionness",
+    "thresh": 0.3,
+    "F1_30s": 0.5375160521005319,
+    "Prec_30s": 0.47797716150081565,
+    "Rec_30s": 0.6139983235540654,
+    "F1_5s": 0.1482296826270409,
+    "spots_per_game": 99.94565217391305,
+    "total_spots": 9195,
+    "a_mAP": 0.1950287773784601,
+    "a_mAP_30": 0.20357105528500058,
+    "a_mAP_tight": 0.020024839037173132
+  },
+  "test_metrics": {
+    "W_nms": 30,
+    "nms_mode": "fg_actionness",
+    "thresh": 0.3,
+    "F1_30s": 0.5282846193445062,
+    "Prec_30s": 0.46547727043644793,
+    "Rec_30s": 0.6106850039672045,
+    "F1_5s": 0.1555797060001144,
+    "spots_per_game": 101.23469387755102,
+    "total_spots": 9921,
+    "a_mAP": 0.17912774646072122,
+    "a_mAP_30": 0.1925517719251183,
+    "a_mAP_tight": 0.018896273759348395
+  }
+}
