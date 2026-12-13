@@ -1,0 +1,34 @@
+{
+  "exp_id": "branch_b_c2",
+  "prompt_mode": "C2",
+  "prompt_dropout": 0.2,
+  "completed": true,
+  "best_epoch": 13,
+  "best_val_loss": 0.33240407186427284,
+  "val_metrics": {
+    "Bleu_1": 0.29651160896635037,
+    "Bleu_4": 0.08515679560293121,
+    "METEOR": 0.2526497041286291,
+    "ROUGE_L": 0.26926974530710585,
+    "CIDEr": 0.4298236281124812,
+    "Distinct_1": 0.006220904745005532,
+    "Distinct_2": 0.018820806878016273,
+    "Max_Rep_Rate": 0.039396479463537304,
+    "Unique_Captions": 578,
+    "Trunc_Rate": 0.0,
+    "Distinct_2_per_match": 0.41083876965704197
+  },
+  "test_metrics": {
+    "Bleu_1": 0.3012391585562463,
+    "Bleu_4": 0.09152058378580882,
+    "METEOR": 0.25515508543323734,
+    "ROUGE_L": 0.2705650177639789,
+    "CIDEr": 0.45512382008580193,
+    "Distinct_1": 0.006087744340809396,
+    "Distinct_2": 0.0186204674313216,
+    "Max_Rep_Rate": 0.04430044961650357,
+    "Unique_Captions": 588,
+    "Trunc_Rate": 0.0,
+    "Distinct_2_per_match": 0.40683969312874246
+  }
+}
