@@ -1,0 +1,33 @@
+{
+  "config": {
+    "speak_rate_wps": 3.0,
+    "pause_sec": 2.14,
+    "wait_sec": 2.14,
+    "min_speak_sec": 7.71,
+    "skip_step_sec": 8.0,
+    "jaccard_2gram_max": 0.5,
+    "minilm_cos_max": 0.85
+  },
+  "n_games": 98,
+  "runtime_sec": 665.32,
+  "captions_before_major": 9921,
+  "captions_added_filler": 42999,
+  "captions_after_total": 52920,
+  "avg_captions_per_game_before": 101.23,
+  "avg_captions_per_game_after": 540.0,
+  "filler_words_mean": 18.36,
+  "gap_sec_before": {
+    "mean": 46.03,
+    "median": 26.41,
+    "p95": 148.73,
+    "max": 483.2,
+    "pct_gt_30s": 46.15
+  },
+  "gap_sec_after": {
+    "mean": 3.81,
+    "median": 2.14,
+    "p95": 11.19,
+    "max": 42.75,
+    "pct_gt_30s": 0.04
+  }
+}
