@@ -1,0 +1,25 @@
+{
+  "game": "england_epl/2014-2015/2015-05-17 - 18-00 Manchester United 1 - 1 Arsenal",
+  "match_duration_s": 5743.2,
+  "T_BranchA_s": 0.047,
+  "T_Major_event_ms": {
+    "n": 80,
+    "min_ms": 125.87,
+    "max_ms": 654.61,
+    "mean_ms": 371.01,
+    "median_ms": 356.13,
+    "p95_ms": 593.58,
+    "std_ms": 125.71
+  },
+  "T_GapFill_step_ms": {
+    "n": 419,
+    "min_ms": 201.3,
+    "max_ms": 771.1,
+    "mean_ms": 423.14,
+    "median_ms": 404.5,
+    "p95_ms": 640.15,
+    "std_ms": 112.44
+  },
+  "T_Full_Match_s": 207.033,
+  "RTF": 0.036
+}
