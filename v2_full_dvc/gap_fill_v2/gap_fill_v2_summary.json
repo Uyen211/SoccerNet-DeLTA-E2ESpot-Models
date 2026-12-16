@@ -1,0 +1,21 @@
+{
+  "best_major_combo_id": "A_V2__B_V2__C2_gated__D1",
+  "wait_sec": 4.5,
+  "dedup_win_sec": 300.0,
+  "n_major": 8606,
+  "n_filler": 28007,
+  "n_total": 36613,
+  "mean_gap_before_s": 53.85,
+  "mean_gap_after_s": 8.36,
+  "pct_gap_gt_30s_after": 1.26,
+  "within_match_dup_pct": 56.49,
+  "h1_0_10m_fillers": 3394,
+  "half_hallucinations": 79,
+  "filler_diversity": {
+    "Distinct_1": 0.00238632375795859,
+    "Distinct_2": 0.008356208622638462,
+    "Max_Rep_Rate": 0.04609561895240476,
+    "Unique_Captions": 1074,
+    "Trunc_Rate": 0.0
+  }
+}
