@@ -1,0 +1,828 @@
+1
+00:00:00,960 --> 00:00:03,624
+[EVENT - WHISTLE] The game restarts for the second half.
+
+2
+00:00:07,793 --> 00:00:12,209
+[BO SUNG] [PLAYER] ([TEAM]) is flagged offside and it's not the first time today.
+
+3
+00:00:16,293 --> 00:00:20,445
+[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+
+4
+00:00:24,126 --> 00:00:30,774
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+5
+00:00:46,560 --> 00:00:57,216
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a promising strike towards the middle of the goal. [PLAYER] guesses his intention and denies him with a fine save.
+
+6
+00:01:02,727 --> 00:01:08,055
+[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+
+7
+00:01:11,894 --> 00:01:17,030
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+
+8
+00:01:20,394 --> 00:01:26,850
+[BO SUNG] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+
+9
+00:01:29,894 --> 00:01:34,622
+[BO SUNG] [PLAYER] ([TEAM]) fails to beat the offside trap and the linesman puts his flag up.
+
+10
+00:01:39,394 --> 00:01:48,274
+[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+11
+00:01:51,894 --> 00:01:56,670
+[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+
+12
+00:02:01,060 --> 00:02:06,292
+[BO SUNG] [TEAM] are bossing possession at the moment by exchanging some precise passes from player to player.
+
+13
+00:02:10,894 --> 00:02:18,286
+[BO SUNG] The [TEAM] players keep the ball and are exchanging a combination of passes. They are waiting for gaps in the defence to open up.
+
+14
+00:02:39,394 --> 00:02:45,322
+[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+
+15
+00:02:50,560 --> 00:02:56,416
+[BO SUNG] [PLAYER] ([TEAM]) slaloms his way past challenges, but an opposing player does well to get the ball away.
+
+16
+00:03:08,640 --> 00:03:11,760
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) takes a short corner kick.
+
+17
+00:03:15,473 --> 00:03:21,449
+[BO SUNG] [PLAYER] ([TEAM]) collects a pass inside the box and unleashes a shot which is brilliantly blocked by a defender.
+
+18
+00:03:26,306 --> 00:03:35,186
+[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+19
+00:03:38,806 --> 00:03:42,742
+[BO SUNG] [TEAM] are showcasing great team work and neat passing moves.
+
+20
+00:03:46,640 --> 00:03:51,296
+[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass.
+
+21
+00:03:59,520 --> 00:04:07,464
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass on the edge of the box and shoots. His poorly placed shot flies well wide of the left post.
+
+22
+00:04:28,353 --> 00:04:38,481
+[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) finds himself unmarked in a promising position after receiving a cross on the edge of the box and his attempt sails a whisker wide of the left post.
+
+23
+00:04:44,520 --> 00:04:52,680
+[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself and goes for goal from long range. It never troubles the goalkeeper as it flies into the stands.
+
+24
+00:04:57,353 --> 00:05:00,401
+[BO SUNG] [PLAYER] ([TEAM]) is caught offside!
+
+25
+00:05:03,520 --> 00:05:11,056
+[BO SUNG] [PLAYER] ([TEAM]) fails to find any of his teammates inside the box as his pass is blocked. [TEAM] will take a corner kick.
+
+26
+00:05:26,400 --> 00:05:38,832
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack. [TEAM] force a corner. Their opponents will face another attacking threat.
+
+27
+00:05:52,320 --> 00:05:56,568
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) decides to speed play up with a short corner kick.
+
+28
+00:06:00,820 --> 00:06:10,948
+[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) finds himself unmarked in a promising position after receiving a cross on the edge of the box and his attempt sails a whisker wide of the left post.
+
+29
+00:06:16,987 --> 00:06:24,115
+[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself inside the box after an accurate pass and takes a shot that goes just wide of the left post.
+
+30
+00:06:30,153 --> 00:06:39,441
+[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) displays good awareness near the penalty spot to get on the end of a cross, but he sends his header narrowly wide of the left post.
+
+31
+00:06:45,653 --> 00:06:49,277
+[BO SUNG] [TEAM] hold the ball and are exchanging some long passes.
+
+32
+00:06:53,487 --> 00:06:58,719
+[BO SUNG] [TEAM] are bossing possession at the moment by exchanging some precise passes from player to player.
+
+33
+00:07:03,320 --> 00:07:09,968
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+34
+00:07:22,487 --> 00:07:27,263
+[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+
+35
+00:07:31,653 --> 00:07:37,581
+[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+
+36
+00:07:42,820 --> 00:07:47,668
+[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+
+37
+00:08:16,320 --> 00:08:21,840
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+
+38
+00:08:34,080 --> 00:08:46,152
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) gets into a good scoring position. He creates some space for himself and tries his luck from distance. His decent effort towards the middle of the goal is, however, saved by [PLAYER]!
+
+39
+00:08:49,913 --> 00:08:55,289
+[BO SUNG] [PLAYER] ([TEAM]) sends a teasing cross into the area, but [PLAYER], intercepts the ball.
+
+40
+00:09:07,080 --> 00:09:12,840
+[BO SUNG] [PLAYER] ([TEAM]) commits a rough foul. [REFEREE] stops the game and makes a call.
+
+41
+00:09:16,246 --> 00:09:22,894
+[BO SUNG] The [TEAM] players are exchanging some short passes to try and open up the opposition’s defence and hit them swiftly on the break.
+
+42
+00:09:28,413 --> 00:09:35,613
+[BO SUNG] [PLAYER] ([TEAM]) fails to find any of his teammates inside the box as his pass is blocked. [TEAM] have a corner.
+
+43
+00:09:48,000 --> 00:09:57,312
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away. The ball goes out of play. [TEAM] are awarded a corner kick.
+
+44
+00:10:07,680 --> 00:10:15,288
+[EVENT - CORNER] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+
+45
+00:10:21,180 --> 00:10:28,044
+[BO SUNG] [PLAYER] ([TEAM]) takes a shot from the edge of the box, but it's not a big threat for the goalkeeper as his effort is blocked by a defender.
+
+46
+00:10:35,013 --> 00:10:39,957
+[BO SUNG] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared.
+
+47
+00:10:44,513 --> 00:10:51,161
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+48
+00:10:55,680 --> 00:11:00,912
+[BO SUNG] The ball is cleared after [PLAYER] ([TEAM]) attempted to dribble past an opposing player.
+
+49
+00:11:04,847 --> 00:11:14,783
+[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him. The ball is out of play. [TEAM] will take a throw-in.
+
+50
+00:11:27,680 --> 00:11:32,408
+[BO SUNG] [PLAYER] ([TEAM]) fails to beat the offside trap and the linesman puts his flag up.
+
+51
+00:11:37,180 --> 00:11:42,316
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+
+52
+00:11:53,680 --> 00:12:00,832
+[BO SUNG] [PLAYER] ([TEAM]) finds himself beyond the last defender, but the game is stopped by the referee after the linesman signals for offside.
+
+53
+00:12:05,513 --> 00:12:10,409
+[BO SUNG] The linesman raises his flag for offside before [PLAYER] ([TEAM]) heads on.
+
+54
+00:12:14,013 --> 00:12:19,053
+[BO SUNG] Flag goes up against [PLAYER] ([TEAM]) and the referee blows his whistle for offside.
+
+55
+00:12:23,180 --> 00:12:30,116
+[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates with a fine lofted pass, but the defence reacts well to intercept the effort.
+
+56
+00:12:36,960 --> 00:12:40,224
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is flagged for offside.
+
+57
+00:12:43,460 --> 00:12:48,860
+[BO SUNG] The linesman signals that [PLAYER] ([TEAM]) is offside and the referee confirms the decision.
+
+58
+00:13:08,627 --> 00:13:16,883
+[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates inside the box with a chip pass, but one of the defending players reacts superbly and intercepts the ball.
+
+59
+00:13:22,460 --> 00:13:28,604
+[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates, but puts far too much on the pass and the chance is gone.
+
+60
+00:13:34,293 --> 00:13:38,229
+[BO SUNG] [TEAM] are showcasing great team work and neat passing moves.
+
+61
+00:13:56,160 --> 00:14:02,088
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+
+62
+00:14:07,327 --> 00:14:10,879
+[BO SUNG] [PLAYER] ([TEAM]) tries to send a pass but it's blocked.
+
+63
+00:14:15,160 --> 00:14:24,040
+[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+64
+00:14:27,660 --> 00:14:32,316
+[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+
+65
+00:14:36,827 --> 00:14:44,219
+[BO SUNG] The [TEAM] players keep the ball and are exchanging a combination of passes. They are waiting for gaps in the defence to open up.
+
+66
+00:14:49,327 --> 00:14:54,463
+[BO SUNG] The [TEAM] players are exchanging short passes in an attempt to create a shooting opportunity.
+
+67
+00:14:58,827 --> 00:15:05,355
+[BO SUNG] [PLAYER] ([TEAM]) is penalised for a foul. [REFEREE] had a clear view and blows his whistle.
+
+68
+00:15:08,660 --> 00:15:12,716
+[BO SUNG] [PLAYER] ([TEAM]) is penalised after knocking an opponent down.
+
+69
+00:15:16,160 --> 00:15:21,320
+[BO SUNG] [PLAYER] ([TEAM]) sends a teasing cross into the area, but [PLAYER intercepts the ball.
+
+70
+00:15:33,327 --> 00:15:39,663
+[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball away to eliminate the danger.
+
+71
+00:15:49,440 --> 00:15:55,008
+[EVENT - SUBSTITUTION] [COACH] has decided to make a change. [PLAYER] ([TEAM]) replaces [PLAYER].
+
+72
+00:15:57,607 --> 00:16:04,255
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+73
+00:16:08,774 --> 00:16:11,966
+[BO SUNG] [PLAYER] ([TEAM]) is going to take the penalty!
+
+74
+00:16:15,940 --> 00:16:21,268
+[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+
+75
+00:16:25,107 --> 00:16:30,915
+[BO SUNG] [PLAYER] ([TEAM]) is penalised for holding. [REFEREE] signals a set piece.
+
+76
+00:16:33,274 --> 00:16:37,594
+[BO SUNG] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul.
+
+77
+00:16:50,107 --> 00:16:55,963
+[BO SUNG] [PLAYER] ([TEAM]) slaloms his way past challenges, but an opposing player does well to get the ball away.
+
+78
+00:17:11,520 --> 00:17:22,176
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a promising strike towards the middle of the goal. [PLAYER] guesses his intention and denies him with a fine save.
+
+79
+00:17:33,120 --> 00:17:43,896
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him. The ball is out of play. [TEAM] will have a chance to score from a corner.
+
+80
+00:18:00,480 --> 00:18:08,088
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+
+81
+00:18:13,980 --> 00:18:25,188
+[BO SUNG] [PLAYER] ([TEAM]) gets to the rebound just outside the box, but his attempt is blocked by one of the defending players. [TEAM] force a corner. Their opponents will face another attacking threat.
+
+82
+00:18:29,147 --> 00:18:33,299
+[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+
+83
+00:18:36,980 --> 00:18:41,276
+[BO SUNG] [PLAYER] ([TEAM]) is heading toward the corner flag to take the set piece.
+
+84
+00:18:45,813 --> 00:18:54,069
+[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates inside the box with a chip pass, but one of the defending players reacts superbly and intercepts the ball.
+
+85
+00:19:00,960 --> 00:19:08,808
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a sweet pass inside the box, but his effort on goal is blocked by the defender. [TEAM] have a corner.
+
+86
+00:19:26,400 --> 00:19:34,008
+[EVENT - CORNER] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+
+87
+00:19:47,520 --> 00:19:50,784
+[EVENT - CORNER] [PLAYER] ([TEAM]) is flagged for offside.
+
+88
+00:19:54,020 --> 00:19:58,868
+[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+
+89
+00:20:03,187 --> 00:20:09,643
+[BO SUNG] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+
+90
+00:20:20,687 --> 00:20:25,631
+[BO SUNG] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared.
+
+91
+00:20:38,187 --> 00:20:42,963
+[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+
+92
+00:20:47,353 --> 00:20:54,289
+[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates with a fine lofted pass, but the defence reacts well to intercept the effort.
+
+93
+00:21:18,720 --> 00:21:21,984
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is flagged for offside.
+
+94
+00:21:25,220 --> 00:21:29,300
+[BO SUNG] [PLAYER] ([TEAM]) times his run too early and the line is cleared.
+
+95
+00:21:37,440 --> 00:21:44,784
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a slide tackle, but referee [REFEREE] blows for a foul. [TEAM] have a free kick.
+
+96
+00:21:53,760 --> 00:22:01,608
+[EVENT - OPEN-PLAY] [REFEREE] blows his whistle and it's [PLAYER] ([TEAM]) who is penalised for an offensive foul. Good decision by the referee.
+
+97
+00:22:04,927 --> 00:22:10,063
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+
+98
+00:22:13,427 --> 00:22:19,283
+[BO SUNG] [PLAYER] ([TEAM]) sends in a lofted cross from a long-range free kick, but his poor effort goes out of play.
+
+99
+00:22:24,594 --> 00:22:29,058
+[BO SUNG] [PLAYER] ([TEAM]) fails to find a teammate across the pitch with a long ball.
+
+100
+00:22:33,760 --> 00:22:40,408
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+101
+00:22:44,927 --> 00:22:50,375
+[BO SUNG] [PLAYER] ([TEAM]) finds himself beyond the last defender, but the game is stopped for offside.
+
+102
+00:22:54,427 --> 00:22:59,083
+[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass.
+
+103
+00:23:04,260 --> 00:23:07,548
+[BO SUNG] [PLAYER] ([TEAM]) is able to continue to play.
+
+104
+00:23:11,427 --> 00:23:18,123
+[BO SUNG] Flag up against [PLAYER] ([TEAM]). He had space to move into behind the defence, but he went too soon.
+
+105
+00:23:22,260 --> 00:23:26,988
+[BO SUNG] [PLAYER] ([TEAM]) fails to beat the offside trap and the linesman puts his flag up.
+
+106
+00:23:31,760 --> 00:23:36,416
+[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+
+107
+00:23:48,927 --> 00:23:52,887
+[BO SUNG] [TEAM] hold the ball and display nice passing from player to player.
+
+108
+00:23:57,427 --> 00:24:03,355
+[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+
+109
+00:24:32,594 --> 00:24:37,298
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul after unfairly battling his opponent for the ball.
+
+110
+00:24:49,440 --> 00:24:58,536
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared. The ball goes out of play and [TEAM] have been awarded a corner kick.
+
+111
+00:25:27,607 --> 00:25:38,095
+[BO SUNG] [PLAYER] ([TEAM]) gets to the rebound just outside the box, but his attempt is blocked by one of the defending players. The referee points to the corner flag and [TEAM] will take a corner.
+
+112
+00:25:48,000 --> 00:25:52,704
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a bad challenge and the referee blows his whistle for a foul.
+
+113
+00:25:57,500 --> 00:26:02,348
+[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+
+114
+00:26:14,667 --> 00:26:21,315
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+115
+00:26:25,833 --> 00:26:29,985
+[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+
+116
+00:27:13,667 --> 00:27:20,531
+[BO SUNG] [PLAYER] ([TEAM]) is penalised after knocking an opponent down. A free kick has been awarded to [TEAM].
+
+117
+00:27:23,833 --> 00:27:27,025
+[BO SUNG] [PLAYER] ([TEAM]) is going to take the penalty!
+
+118
+00:27:31,000 --> 00:27:36,808
+[BO SUNG] [PLAYER] ([TEAM]) is penalised for holding. [REFEREE] signals a set piece.
+
+119
+00:28:35,167 --> 00:28:38,455
+[BO SUNG] [PLAYER] ([TEAM]) is able to continue to play.
+
+120
+00:29:38,333 --> 00:29:44,789
+[BO SUNG] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+
+121
+00:29:55,200 --> 00:29:59,472
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is adjudged to have been offside when making his run.
+
+122
+00:30:03,700 --> 00:30:08,740
+[BO SUNG] [PLAYER] ([TEAM]) times his run too early and the linesman raises his flag for offside.
+
+123
+00:30:21,200 --> 00:30:26,720
+[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+
+124
+00:30:42,720 --> 00:30:54,504
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack. The ball goes out of play and [TEAM] have been awarded a corner kick.
+
+125
+00:31:08,160 --> 00:31:15,768
+[EVENT - CORNER] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+
+126
+00:31:21,660 --> 00:31:27,636
+[BO SUNG] [PLAYER] ([TEAM]) collects a pass inside the box and unleashes a shot which is brilliantly blocked by a defender.
+
+127
+00:31:48,493 --> 00:31:53,197
+[BO SUNG] [PLAYER] ([TEAM]) gets the ball and drives a shot high over the bar from the edge.
+
+128
+00:31:58,327 --> 00:32:02,983
+[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+
+129
+00:32:07,493 --> 00:32:12,341
+[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+
+130
+00:32:16,660 --> 00:32:20,812
+[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+
+131
+00:32:24,493 --> 00:32:30,421
+[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+
+132
+00:32:35,660 --> 00:32:40,436
+[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+
+133
+00:33:08,827 --> 00:33:12,763
+[BO SUNG] [TEAM] are showcasing great team work and neat passing moves.
+
+134
+00:33:24,660 --> 00:33:30,540
+[BO SUNG] [PLAYER] ([TEAM]) attempts to slip the ball through the defence, but is unable to find any of his teammates.
+
+135
+00:33:35,493 --> 00:33:40,149
+[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass.
+
+136
+00:33:45,327 --> 00:33:51,975
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+137
+00:33:56,493 --> 00:34:03,021
+[BO SUNG] [PLAYER] ([TEAM]) is penalised for a foul. [REFEREE] had a clear view and blows his whistle.
+
+138
+00:34:23,520 --> 00:34:28,752
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a slide tackle, but referee [REFEREE] blows for a foul.
+
+139
+00:34:32,353 --> 00:34:38,353
+[BO SUNG] [REFEREE] blows his whistle as [PLAYER] ([TEAM]) used excessive force in the tackle during an attack.
+
+140
+00:34:49,440 --> 00:35:01,224
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack. The ball goes out of play and [TEAM] have been awarded a corner kick.
+
+141
+00:35:15,273 --> 00:35:24,153
+[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+142
+00:35:27,773 --> 00:35:33,293
+[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+
+143
+00:35:37,940 --> 00:35:44,804
+[BO SUNG] [PLAYER] ([TEAM]) takes a shot from the edge of the box, but it's not a big threat for the goalkeeper as his effort is blocked by a defender.
+
+144
+00:35:51,773 --> 00:36:02,045
+[BO SUNG] [PLAYER] ([TEAM]) latches on to an accurate pass on the edge of the box and immediately unleashes a shot which is wide of the mark. The ball goes out of play and [TEAM] will have a goal kick.
+
+145
+00:36:17,280 --> 00:36:21,600
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul.
+
+146
+00:36:26,113 --> 00:36:31,441
+[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+
+147
+00:36:35,280 --> 00:36:45,648
+[BO SUNG] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a low strike towards the middle of the goal. [PLAYER]'s teammate makes a comfortable save to stop the effort.
+
+148
+00:36:51,113 --> 00:37:00,329
+[BO SUNG] [PLAYER] ([TEAM]) latches on to a precise pass and finds himself one-on-one with the keeper, but his effort is straight at [PLAYER], who is alert and makes an easy save to deny him.
+
+149
+00:37:06,720 --> 00:37:16,224
+[EVENT - SOCCER-BALL] Goal! [PLAYER] puts the ball across the area and [PLAYER] ([TEAM]) has the easiest task in the world to tuck the ball into an empty net. 1:0.
+
+150
+00:37:20,220 --> 00:37:29,100
+[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+151
+00:37:32,720 --> 00:37:35,912
+[BO SUNG] [PLAYER] ([TEAM]) is going to take the penalty!
+
+152
+00:37:39,887 --> 00:37:44,039
+[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+
+153
+00:37:47,720 --> 00:37:54,584
+[BO SUNG] [PLAYER] ([TEAM]) is penalised after knocking an opponent down. A free kick has been awarded to [TEAM].
+
+154
+00:38:02,880 --> 00:38:08,256
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) sends a teasing cross into the area, but [PLAYER] intercepts the ball.
+
+155
+00:38:12,047 --> 00:38:17,567
+[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+
+156
+00:38:25,440 --> 00:38:37,536
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a low pass just outside the box and unleashes a fine strike towards the middle of the goal. [PLAYER] pulls off a reflexive save to block his effort. Nice goalkeeping skill, indeed.
+
+157
+00:38:49,440 --> 00:38:56,568
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a yard for himself inside the box after an accurate pass and takes a shot that goes just wide of the left post.
+
+158
+00:39:11,520 --> 00:39:17,784
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass inside the box and takes a shot that flies just wide of the left post.
+
+159
+00:39:31,020 --> 00:39:39,588
+[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself and goes for goal from long range. It never troubles the goalkeeper as it flies well wide of the right post.
+
+160
+00:39:44,853 --> 00:39:54,141
+[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) displays good awareness near the penalty spot to get on the end of a cross, but he sends his header narrowly wide of the left post.
+
+161
+00:40:00,353 --> 00:40:08,393
+[BO SUNG] [PLAYER] ([TEAM]) latches on to a precise pass on the edge of the box, but miskicks his shot and the ball goes high over the bar. Poor effort!
+
+162
+00:40:14,187 --> 00:40:22,563
+[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass. The ball goes out of play and [TEAM] will have a goal kick.
+
+163
+00:40:28,353 --> 00:40:35,217
+[BO SUNG] [PLAYER] ([TEAM]) receives a pass and decides to smash the ball from long range, but his poor effort sails high over the bar.
+
+164
+00:40:40,520 --> 00:40:49,232
+[BO SUNG] [PLAYER] ([TEAM]) receives a pass and tries his luck with a long-range powerful effort. His poorly placed shot lacks accuracy and flies way over the crossbar.
+
+165
+00:41:01,687 --> 00:41:06,463
+[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+
+166
+00:41:10,853 --> 00:41:15,989
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+
+167
+00:41:26,400 --> 00:41:34,248
+[EVENT - OPEN-PLAY] [REFEREE] blows his whistle and it's [PLAYER] ([TEAM]) who is penalised for an offensive foul. Good decision by the referee.
+
+168
+00:41:37,567 --> 00:41:42,895
+[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+
+169
+00:41:46,734 --> 00:41:51,390
+[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+
+170
+00:41:55,900 --> 00:41:59,524
+[BO SUNG] [TEAM] hold the ball and are exchanging some long passes.
+
+171
+00:42:03,734 --> 00:42:08,510
+[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+
+172
+00:42:12,900 --> 00:42:17,220
+[BO SUNG] The game is interrupted as [PLAYER] ([TEAM]) is flagged offside.
+
+173
+00:42:29,280 --> 00:42:35,304
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass on the edge of the box and bends his effort inches wide of the left post.
+
+174
+00:43:05,113 --> 00:43:12,649
+[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself on the edge of the box after picking up a pass, but produces a poor effort that sails high over the bar.
+
+175
+00:43:19,680 --> 00:43:30,072
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a low strike towards the middle of the goal. [PLAYER] guesses his intention and denies him with a fine save.
+
+176
+00:43:35,847 --> 00:43:42,279
+[BO SUNG] [PLAYER] ([TEAM]) picks up a pass and hits the ball towards goal, but he can't generate enough power to trouble [PLAYER].
+
+177
+00:43:47,347 --> 00:43:51,715
+[BO SUNG] [PLAYER] ([TEAM]) collects a pass and has an effort from distance which is blocked.
+
+178
+00:43:56,514 --> 00:43:59,778
+[BO SUNG] [PLAYER] ([TEAM]) is flagged for offside.
+
+179
+00:44:03,014 --> 00:44:11,054
+[BO SUNG] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul. [TEAM] earn a free kick which could lead to a goal-scoring opportunity.
+
+180
+00:44:23,847 --> 00:44:28,983
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+
+181
+00:44:32,347 --> 00:44:38,155
+[BO SUNG] [PLAYER] ([TEAM]) is penalised for holding. [REFEREE] signals a set piece.
+
+182
+00:44:47,520 --> 00:44:51,672
+[EVENT - SUBSTITUTION] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+
+183
+00:44:55,353 --> 00:45:02,001
+[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+
+184
+00:45:11,520 --> 00:45:17,088
+[EVENT - SUBSTITUTION] [COACH] has decided to make a change. [PLAYER] ([TEAM]) replaces [PLAYER].
+
+185
+00:45:35,687 --> 00:45:41,903
+[BO SUNG] [PLAYER] ([TEAM]) pulls the jersey of one of the opposition players and [REFEREE] blows his whistle for a foul.
+
+186
+00:45:46,520 --> 00:45:54,200
+[BO SUNG] [REFEREE] blows his whistle after [PLAYER] ([TEAM]) kicks an opponent's legs instead of the ball. [TEAM] have a free kick.
+
+187
+00:45:59,520 --> 00:46:03,840
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul.
+
+188
+00:46:08,353 --> 00:46:15,169
+[BO SUNG] [PLAYER] ([TEAM]) commits a foul after unfairly battling his opponent for the ball. [TEAM] have a free kick.
+
+189
+00:46:26,853 --> 00:46:33,381
+[BO SUNG] [PLAYER] ([TEAM]) is penalised for a foul. [REFEREE] had a clear view and blows his whistle.
+
+190
+00:46:36,686 --> 00:46:40,550
+[BO SUNG] [PLAYER] ([TEAM]) is going to send the ball in from the free kick.
+
+191
+00:46:53,520 --> 00:46:58,176
+[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+
+192
+00:47:06,720 --> 00:47:09,984
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is flagged for offside.
+
+193
+00:47:13,220 --> 00:47:18,620
+[BO SUNG] The linesman signals that [PLAYER] ([TEAM]) is offside and the referee confirms the decision.
+
+194
+00:47:30,387 --> 00:47:34,059
+[BO SUNG] [PLAYER] ([TEAM]) receives a yellow card for infringement.
+
+195
+00:48:01,553 --> 00:48:06,401
+[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+
+196
+00:48:10,720 --> 00:48:18,280
+[BO SUNG] [PLAYER] ([TEAM]) receives a good pass just outside the box, unleashes a strike from a promising position, but the shot is blocked by the defender.
+
+197
+00:48:23,553 --> 00:48:30,393
+[BO SUNG] [PLAYER] ([TEAM]) delivers a long ball, but it lacks enough power to reach his teammates and is intercepted by one of the defenders.
+
+198
+00:48:35,720 --> 00:48:44,600
+[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+199
+00:48:48,480 --> 00:48:56,112
+[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack.
+
+200
+00:49:01,647 --> 00:49:06,495
+[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+
+201
+00:49:10,814 --> 00:49:16,742
+[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+
+202
+00:49:31,200 --> 00:49:40,080
+[EVENT - CORNER] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+
+203
+00:49:43,700 --> 00:49:49,220
+[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+
+204
+00:49:53,867 --> 00:49:58,811
+[BO SUNG] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared.
+
+205
+00:50:08,160 --> 00:50:14,616
+[EVENT - Y-CARD] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+
+206
+00:50:23,520 --> 00:50:29,088
+[EVENT - WHISTLE] The referee blows his whistle for half-time, bringing to a close the first 45 minutes of the match.
+
+207
+00:50:42,240 --> 00:50:42,950
+[EVENT - OPEN-PLAY] The referee blows his whistle for half-time, bringing to a close the first 45 minutes of the match.
+
