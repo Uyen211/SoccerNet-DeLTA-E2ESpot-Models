@@ -1,0 +1,221 @@
+[Script Info]
+Title: SoccerCommentator V2 Demo
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EventStyle,DejaVu Sans,30,&H0000D7FF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1,2,40,40,36,1
+Style: FillerStyle,DejaVu Sans,28,&H00FFFF00,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2.0,1,2,40,40,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.96,0:00:03.62,EventStyle,,0,0,0,,[EVENT - WHISTLE] The game restarts for the second half.
+Dialogue: 0,0:00:07.79,0:00:12.21,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is flagged offside and it's not the first time today.
+Dialogue: 0,0:00:16.29,0:00:20.44,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+Dialogue: 0,0:00:24.13,0:00:30.77,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:00:46.56,0:00:57.22,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a promising strike towards the middle of the goal. [PLAYER] guesses his intention and denies him with a fine save.
+Dialogue: 0,0:01:02.73,0:01:08.05,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+Dialogue: 0,0:01:11.89,0:01:17.03,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+Dialogue: 0,0:01:20.39,0:01:26.85,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+Dialogue: 0,0:01:29.89,0:01:34.62,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to beat the offside trap and the linesman puts his flag up.
+Dialogue: 0,0:01:39.39,0:01:48.27,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:01:51.89,0:01:56.67,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+Dialogue: 0,0:02:01.06,0:02:06.29,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] are bossing possession at the moment by exchanging some precise passes from player to player.
+Dialogue: 0,0:02:10.89,0:02:18.29,FillerStyle,,0,0,0,,[BO SUNG] The [TEAM] players keep the ball and are exchanging a combination of passes. They are waiting for gaps in the defence to open up.
+Dialogue: 0,0:02:39.39,0:02:45.32,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+Dialogue: 0,0:02:50.56,0:02:56.42,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slaloms his way past challenges, but an opposing player does well to get the ball away.
+Dialogue: 0,0:03:08.64,0:03:11.76,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) takes a short corner kick.
+Dialogue: 0,0:03:15.47,0:03:21.45,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) collects a pass inside the box and unleashes a shot which is brilliantly blocked by a defender.
+Dialogue: 0,0:03:26.31,0:03:35.19,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:03:38.81,0:03:42.74,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] are showcasing great team work and neat passing moves.
+Dialogue: 0,0:03:46.64,0:03:51.30,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass.
+Dialogue: 0,0:03:59.52,0:04:07.46,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass on the edge of the box and shoots. His poorly placed shot flies well wide of the left post.
+Dialogue: 0,0:04:28.35,0:04:38.48,FillerStyle,,0,0,0,,[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) finds himself unmarked in a promising position after receiving a cross on the edge of the box and his attempt sails a whisker wide of the left post.
+Dialogue: 0,0:04:44.52,0:04:52.68,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself and goes for goal from long range. It never troubles the goalkeeper as it flies into the stands.
+Dialogue: 0,0:04:57.35,0:05:00.40,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is caught offside!
+Dialogue: 0,0:05:03.52,0:05:11.06,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to find any of his teammates inside the box as his pass is blocked. [TEAM] will take a corner kick.
+Dialogue: 0,0:05:26.40,0:05:38.83,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack. [TEAM] force a corner. Their opponents will face another attacking threat.
+Dialogue: 0,0:05:52.32,0:05:56.57,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) decides to speed play up with a short corner kick.
+Dialogue: 0,0:06:00.82,0:06:10.95,FillerStyle,,0,0,0,,[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) finds himself unmarked in a promising position after receiving a cross on the edge of the box and his attempt sails a whisker wide of the left post.
+Dialogue: 0,0:06:16.99,0:06:24.12,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself inside the box after an accurate pass and takes a shot that goes just wide of the left post.
+Dialogue: 0,0:06:30.15,0:06:39.44,FillerStyle,,0,0,0,,[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) displays good awareness near the penalty spot to get on the end of a cross, but he sends his header narrowly wide of the left post.
+Dialogue: 0,0:06:45.65,0:06:49.28,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] hold the ball and are exchanging some long passes.
+Dialogue: 0,0:06:53.49,0:06:58.72,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] are bossing possession at the moment by exchanging some precise passes from player to player.
+Dialogue: 0,0:07:03.32,0:07:09.97,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:07:22.49,0:07:27.26,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+Dialogue: 0,0:07:31.65,0:07:37.58,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+Dialogue: 0,0:07:42.82,0:07:47.67,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+Dialogue: 0,0:08:16.32,0:08:21.84,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+Dialogue: 0,0:08:34.08,0:08:46.15,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) gets into a good scoring position. He creates some space for himself and tries his luck from distance. His decent effort towards the middle of the goal is, however, saved by [PLAYER]!
+Dialogue: 0,0:08:49.91,0:08:55.29,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a teasing cross into the area, but [PLAYER], intercepts the ball.
+Dialogue: 0,0:09:07.08,0:09:12.84,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a rough foul. [REFEREE] stops the game and makes a call.
+Dialogue: 0,0:09:16.25,0:09:22.89,FillerStyle,,0,0,0,,[BO SUNG] The [TEAM] players are exchanging some short passes to try and open up the opposition’s defence and hit them swiftly on the break.
+Dialogue: 0,0:09:28.41,0:09:35.61,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to find any of his teammates inside the box as his pass is blocked. [TEAM] have a corner.
+Dialogue: 0,0:09:48.00,0:09:57.31,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away. The ball goes out of play. [TEAM] are awarded a corner kick.
+Dialogue: 0,0:10:07.68,0:10:15.29,EventStyle,,0,0,0,,[EVENT - CORNER] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+Dialogue: 0,0:10:21.18,0:10:28.04,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) takes a shot from the edge of the box, but it's not a big threat for the goalkeeper as his effort is blocked by a defender.
+Dialogue: 0,0:10:35.01,0:10:39.96,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared.
+Dialogue: 0,0:10:44.51,0:10:51.16,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:10:55.68,0:11:00.91,FillerStyle,,0,0,0,,[BO SUNG] The ball is cleared after [PLAYER] ([TEAM]) attempted to dribble past an opposing player.
+Dialogue: 0,0:11:04.85,0:11:14.78,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him. The ball is out of play. [TEAM] will take a throw-in.
+Dialogue: 0,0:11:27.68,0:11:32.41,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to beat the offside trap and the linesman puts his flag up.
+Dialogue: 0,0:11:37.18,0:11:42.32,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+Dialogue: 0,0:11:53.68,0:12:00.83,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) finds himself beyond the last defender, but the game is stopped by the referee after the linesman signals for offside.
+Dialogue: 0,0:12:05.51,0:12:10.41,FillerStyle,,0,0,0,,[BO SUNG] The linesman raises his flag for offside before [PLAYER] ([TEAM]) heads on.
+Dialogue: 0,0:12:14.01,0:12:19.05,FillerStyle,,0,0,0,,[BO SUNG] Flag goes up against [PLAYER] ([TEAM]) and the referee blows his whistle for offside.
+Dialogue: 0,0:12:23.18,0:12:30.12,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates with a fine lofted pass, but the defence reacts well to intercept the effort.
+Dialogue: 0,0:12:36.96,0:12:40.22,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is flagged for offside.
+Dialogue: 0,0:12:43.46,0:12:48.86,FillerStyle,,0,0,0,,[BO SUNG] The linesman signals that [PLAYER] ([TEAM]) is offside and the referee confirms the decision.
+Dialogue: 0,0:13:08.63,0:13:16.88,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates inside the box with a chip pass, but one of the defending players reacts superbly and intercepts the ball.
+Dialogue: 0,0:13:22.46,0:13:28.60,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates, but puts far too much on the pass and the chance is gone.
+Dialogue: 0,0:13:34.29,0:13:38.23,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] are showcasing great team work and neat passing moves.
+Dialogue: 0,0:13:56.16,0:14:02.09,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+Dialogue: 0,0:14:07.33,0:14:10.88,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) tries to send a pass but it's blocked.
+Dialogue: 0,0:14:15.16,0:14:24.04,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:14:27.66,0:14:32.32,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+Dialogue: 0,0:14:36.83,0:14:44.22,FillerStyle,,0,0,0,,[BO SUNG] The [TEAM] players keep the ball and are exchanging a combination of passes. They are waiting for gaps in the defence to open up.
+Dialogue: 0,0:14:49.33,0:14:54.46,FillerStyle,,0,0,0,,[BO SUNG] The [TEAM] players are exchanging short passes in an attempt to create a shooting opportunity.
+Dialogue: 0,0:14:58.83,0:15:05.36,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised for a foul. [REFEREE] had a clear view and blows his whistle.
+Dialogue: 0,0:15:08.66,0:15:12.72,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised after knocking an opponent down.
+Dialogue: 0,0:15:16.16,0:15:21.32,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a teasing cross into the area, but [PLAYER intercepts the ball.
+Dialogue: 0,0:15:33.33,0:15:39.66,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball away to eliminate the danger.
+Dialogue: 0,0:15:49.44,0:15:55.01,EventStyle,,0,0,0,,[EVENT - SUBSTITUTION] [COACH] has decided to make a change. [PLAYER] ([TEAM]) replaces [PLAYER].
+Dialogue: 0,0:15:57.61,0:16:04.26,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:16:08.77,0:16:11.97,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is going to take the penalty!
+Dialogue: 0,0:16:15.94,0:16:21.27,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+Dialogue: 0,0:16:25.11,0:16:30.92,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised for holding. [REFEREE] signals a set piece.
+Dialogue: 0,0:16:33.27,0:16:37.59,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul.
+Dialogue: 0,0:16:50.11,0:16:55.96,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slaloms his way past challenges, but an opposing player does well to get the ball away.
+Dialogue: 0,0:17:11.52,0:17:22.18,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a promising strike towards the middle of the goal. [PLAYER] guesses his intention and denies him with a fine save.
+Dialogue: 0,0:17:33.12,0:17:43.90,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him. The ball is out of play. [TEAM] will have a chance to score from a corner.
+Dialogue: 0,0:18:00.48,0:18:08.09,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+Dialogue: 0,0:18:13.98,0:18:25.19,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) gets to the rebound just outside the box, but his attempt is blocked by one of the defending players. [TEAM] force a corner. Their opponents will face another attacking threat.
+Dialogue: 0,0:18:29.15,0:18:33.30,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+Dialogue: 0,0:18:36.98,0:18:41.28,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is heading toward the corner flag to take the set piece.
+Dialogue: 0,0:18:45.81,0:18:54.07,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates inside the box with a chip pass, but one of the defending players reacts superbly and intercepts the ball.
+Dialogue: 0,0:19:00.96,0:19:08.81,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a sweet pass inside the box, but his effort on goal is blocked by the defender. [TEAM] have a corner.
+Dialogue: 0,0:19:26.40,0:19:34.01,EventStyle,,0,0,0,,[EVENT - CORNER] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+Dialogue: 0,0:19:47.52,0:19:50.78,EventStyle,,0,0,0,,[EVENT - CORNER] [PLAYER] ([TEAM]) is flagged for offside.
+Dialogue: 0,0:19:54.02,0:19:58.87,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+Dialogue: 0,0:20:03.19,0:20:09.64,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+Dialogue: 0,0:20:20.69,0:20:25.63,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared.
+Dialogue: 0,0:20:38.19,0:20:42.96,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+Dialogue: 0,0:20:47.35,0:20:54.29,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) attempts to find one of his teammates with a fine lofted pass, but the defence reacts well to intercept the effort.
+Dialogue: 0,0:21:18.72,0:21:21.98,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is flagged for offside.
+Dialogue: 0,0:21:25.22,0:21:29.30,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) times his run too early and the line is cleared.
+Dialogue: 0,0:21:37.44,0:21:44.78,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a slide tackle, but referee [REFEREE] blows for a foul. [TEAM] have a free kick.
+Dialogue: 0,0:21:53.76,0:22:01.61,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [REFEREE] blows his whistle and it's [PLAYER] ([TEAM]) who is penalised for an offensive foul. Good decision by the referee.
+Dialogue: 0,0:22:04.93,0:22:10.06,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+Dialogue: 0,0:22:13.43,0:22:19.28,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends in a lofted cross from a long-range free kick, but his poor effort goes out of play.
+Dialogue: 0,0:22:24.59,0:22:29.06,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to find a teammate across the pitch with a long ball.
+Dialogue: 0,0:22:33.76,0:22:40.41,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:22:44.93,0:22:50.38,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) finds himself beyond the last defender, but the game is stopped for offside.
+Dialogue: 0,0:22:54.43,0:22:59.08,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass.
+Dialogue: 0,0:23:04.26,0:23:07.55,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is able to continue to play.
+Dialogue: 0,0:23:11.43,0:23:18.12,FillerStyle,,0,0,0,,[BO SUNG] Flag up against [PLAYER] ([TEAM]). He had space to move into behind the defence, but he went too soon.
+Dialogue: 0,0:23:22.26,0:23:26.99,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to beat the offside trap and the linesman puts his flag up.
+Dialogue: 0,0:23:31.76,0:23:36.42,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+Dialogue: 0,0:23:48.93,0:23:52.89,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] hold the ball and display nice passing from player to player.
+Dialogue: 0,0:23:57.43,0:24:03.36,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+Dialogue: 0,0:24:32.59,0:24:37.30,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul after unfairly battling his opponent for the ball.
+Dialogue: 0,0:24:49.44,0:24:58.54,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared. The ball goes out of play and [TEAM] have been awarded a corner kick.
+Dialogue: 0,0:25:27.61,0:25:38.10,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) gets to the rebound just outside the box, but his attempt is blocked by one of the defending players. The referee points to the corner flag and [TEAM] will take a corner.
+Dialogue: 0,0:25:48.00,0:25:52.70,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a bad challenge and the referee blows his whistle for a foul.
+Dialogue: 0,0:25:57.50,0:26:02.35,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+Dialogue: 0,0:26:14.67,0:26:21.31,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:26:25.83,0:26:29.98,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+Dialogue: 0,0:27:13.67,0:27:20.53,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised after knocking an opponent down. A free kick has been awarded to [TEAM].
+Dialogue: 0,0:27:23.83,0:27:27.02,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is going to take the penalty!
+Dialogue: 0,0:27:31.00,0:27:36.81,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised for holding. [REFEREE] signals a set piece.
+Dialogue: 0,0:28:35.17,0:28:38.46,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is able to continue to play.
+Dialogue: 0,0:29:38.33,0:29:44.79,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+Dialogue: 0,0:29:55.20,0:29:59.47,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is adjudged to have been offside when making his run.
+Dialogue: 0,0:30:03.70,0:30:08.74,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) times his run too early and the linesman raises his flag for offside.
+Dialogue: 0,0:30:21.20,0:30:26.72,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+Dialogue: 0,0:30:42.72,0:30:54.50,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack. The ball goes out of play and [TEAM] have been awarded a corner kick.
+Dialogue: 0,0:31:08.16,0:31:15.77,EventStyle,,0,0,0,,[EVENT - CORNER] [PLAYER] ([TEAM]) takes the corner kick and sends a lovely ball into the penalty area, but the opposition's defence is ready and knocks the ball to safety.
+Dialogue: 0,0:31:21.66,0:31:27.64,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) collects a pass inside the box and unleashes a shot which is brilliantly blocked by a defender.
+Dialogue: 0,0:31:48.49,0:31:53.20,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) gets the ball and drives a shot high over the bar from the edge.
+Dialogue: 0,0:31:58.33,0:32:02.98,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+Dialogue: 0,0:32:07.49,0:32:12.34,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+Dialogue: 0,0:32:16.66,0:32:20.81,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+Dialogue: 0,0:32:24.49,0:32:30.42,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+Dialogue: 0,0:32:35.66,0:32:40.44,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+Dialogue: 0,0:33:08.83,0:33:12.76,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] are showcasing great team work and neat passing moves.
+Dialogue: 0,0:33:24.66,0:33:30.54,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) attempts to slip the ball through the defence, but is unable to find any of his teammates.
+Dialogue: 0,0:33:35.49,0:33:40.15,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass.
+Dialogue: 0,0:33:45.33,0:33:51.98,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:33:56.49,0:34:03.02,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised for a foul. [REFEREE] had a clear view and blows his whistle.
+Dialogue: 0,0:34:23.52,0:34:28.75,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a slide tackle, but referee [REFEREE] blows for a foul.
+Dialogue: 0,0:34:32.35,0:34:38.35,FillerStyle,,0,0,0,,[BO SUNG] [REFEREE] blows his whistle as [PLAYER] ([TEAM]) used excessive force in the tackle during an attack.
+Dialogue: 0,0:34:49.44,0:35:01.22,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack. The ball goes out of play and [TEAM] have been awarded a corner kick.
+Dialogue: 0,0:35:15.27,0:35:24.15,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:35:27.77,0:35:33.29,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+Dialogue: 0,0:35:37.94,0:35:44.80,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) takes a shot from the edge of the box, but it's not a big threat for the goalkeeper as his effort is blocked by a defender.
+Dialogue: 0,0:35:51.77,0:36:02.04,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) latches on to an accurate pass on the edge of the box and immediately unleashes a shot which is wide of the mark. The ball goes out of play and [TEAM] will have a goal kick.
+Dialogue: 0,0:36:17.28,0:36:21.60,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul.
+Dialogue: 0,0:36:26.11,0:36:31.44,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+Dialogue: 0,0:36:35.28,0:36:45.65,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a low strike towards the middle of the goal. [PLAYER]'s teammate makes a comfortable save to stop the effort.
+Dialogue: 0,0:36:51.11,0:37:00.33,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) latches on to a precise pass and finds himself one-on-one with the keeper, but his effort is straight at [PLAYER], who is alert and makes an easy save to deny him.
+Dialogue: 0,0:37:06.72,0:37:16.22,EventStyle,,0,0,0,,[EVENT - SOCCER-BALL] Goal! [PLAYER] puts the ball across the area and [PLAYER] ([TEAM]) has the easiest task in the world to tuck the ball into an empty net. 1:0.
+Dialogue: 0,0:37:20.22,0:37:29.10,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:37:32.72,0:37:35.91,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is going to take the penalty!
+Dialogue: 0,0:37:39.89,0:37:44.04,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+Dialogue: 0,0:37:47.72,0:37:54.58,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised after knocking an opponent down. A free kick has been awarded to [TEAM].
+Dialogue: 0,0:38:02.88,0:38:08.26,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) sends a teasing cross into the area, but [PLAYER] intercepts the ball.
+Dialogue: 0,0:38:12.05,0:38:17.57,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+Dialogue: 0,0:38:25.44,0:38:37.54,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a low pass just outside the box and unleashes a fine strike towards the middle of the goal. [PLAYER] pulls off a reflexive save to block his effort. Nice goalkeeping skill, indeed.
+Dialogue: 0,0:38:49.44,0:38:56.57,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a yard for himself inside the box after an accurate pass and takes a shot that goes just wide of the left post.
+Dialogue: 0,0:39:11.52,0:39:17.78,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass inside the box and takes a shot that flies just wide of the left post.
+Dialogue: 0,0:39:31.02,0:39:39.59,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself and goes for goal from long range. It never troubles the goalkeeper as it flies well wide of the right post.
+Dialogue: 0,0:39:44.85,0:39:54.14,FillerStyle,,0,0,0,,[BO SUNG] What a chance that is! [PLAYER] ([TEAM]) displays good awareness near the penalty spot to get on the end of a cross, but he sends his header narrowly wide of the left post.
+Dialogue: 0,0:40:00.35,0:40:08.39,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) latches on to a precise pass on the edge of the box, but miskicks his shot and the ball goes high over the bar. Poor effort!
+Dialogue: 0,0:40:14.19,0:40:22.56,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) fails to pick a body out in the box with an over-hit chip pass. The ball goes out of play and [TEAM] will have a goal kick.
+Dialogue: 0,0:40:28.35,0:40:35.22,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) receives a pass and decides to smash the ball from long range, but his poor effort sails high over the bar.
+Dialogue: 0,0:40:40.52,0:40:49.23,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) receives a pass and tries his luck with a long-range powerful effort. His poorly placed shot lacks accuracy and flies way over the crossbar.
+Dialogue: 0,0:41:01.69,0:41:06.46,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+Dialogue: 0,0:41:10.85,0:41:15.99,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+Dialogue: 0,0:41:26.40,0:41:34.25,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [REFEREE] blows his whistle and it's [PLAYER] ([TEAM]) who is penalised for an offensive foul. Good decision by the referee.
+Dialogue: 0,0:41:37.57,0:41:42.90,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a rough challenge and [REFEREE] blows his whistle for an infringement.
+Dialogue: 0,0:41:46.73,0:41:51.39,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+Dialogue: 0,0:41:55.90,0:41:59.52,FillerStyle,,0,0,0,,[BO SUNG] [TEAM] hold the ball and are exchanging some long passes.
+Dialogue: 0,0:42:03.73,0:42:08.51,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a long ball across the pitch, but it misses its target.
+Dialogue: 0,0:42:12.90,0:42:17.22,FillerStyle,,0,0,0,,[BO SUNG] The game is interrupted as [PLAYER] ([TEAM]) is flagged offside.
+Dialogue: 0,0:42:29.28,0:42:35.30,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass on the edge of the box and bends his effort inches wide of the left post.
+Dialogue: 0,0:43:05.11,0:43:12.65,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) makes a yard for himself on the edge of the box after picking up a pass, but produces a poor effort that sails high over the bar.
+Dialogue: 0,0:43:19.68,0:43:30.07,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) receives a precise pass and is given time inside the box to send a low strike towards the middle of the goal. [PLAYER] guesses his intention and denies him with a fine save.
+Dialogue: 0,0:43:35.85,0:43:42.28,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) picks up a pass and hits the ball towards goal, but he can't generate enough power to trouble [PLAYER].
+Dialogue: 0,0:43:47.35,0:43:51.72,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) collects a pass and has an effort from distance which is blocked.
+Dialogue: 0,0:43:56.51,0:43:59.78,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is flagged for offside.
+Dialogue: 0,0:44:03.01,0:44:11.05,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul. [TEAM] earn a free kick which could lead to a goal-scoring opportunity.
+Dialogue: 0,0:44:23.85,0:44:28.98,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul and [REFEREE] immediately signals a free kick.
+Dialogue: 0,0:44:32.35,0:44:38.16,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised for holding. [REFEREE] signals a set piece.
+Dialogue: 0,0:44:47.52,0:44:51.67,EventStyle,,0,0,0,,[EVENT - SUBSTITUTION] [PLAYER] ([TEAM]) is moving okay again after that injury scare.
+Dialogue: 0,0:44:55.35,0:45:02.00,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) hasn't suffered any serious injury which would see him leave the pitch. He's back in the game now.
+Dialogue: 0,0:45:11.52,0:45:17.09,EventStyle,,0,0,0,,[EVENT - SUBSTITUTION] [COACH] has decided to make a change. [PLAYER] ([TEAM]) replaces [PLAYER].
+Dialogue: 0,0:45:35.69,0:45:41.90,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) pulls the jersey of one of the opposition players and [REFEREE] blows his whistle for a foul.
+Dialogue: 0,0:45:46.52,0:45:54.20,FillerStyle,,0,0,0,,[BO SUNG] [REFEREE] blows his whistle after [PLAYER] ([TEAM]) kicks an opponent's legs instead of the ball. [TEAM] have a free kick.
+Dialogue: 0,0:45:59.52,0:46:03.84,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) makes a rough challenge and the referee blows for a foul.
+Dialogue: 0,0:46:08.35,0:46:15.17,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) commits a foul after unfairly battling his opponent for the ball. [TEAM] have a free kick.
+Dialogue: 0,0:46:26.85,0:46:33.38,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is penalised for a foul. [REFEREE] had a clear view and blows his whistle.
+Dialogue: 0,0:46:36.69,0:46:40.55,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) is going to send the ball in from the free kick.
+Dialogue: 0,0:46:53.52,0:46:58.18,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) slides a pass forward, but one of the defenders cuts it out.
+Dialogue: 0,0:47:06.72,0:47:09.98,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) is flagged for offside.
+Dialogue: 0,0:47:13.22,0:47:18.62,FillerStyle,,0,0,0,,[BO SUNG] The linesman signals that [PLAYER] ([TEAM]) is offside and the referee confirms the decision.
+Dialogue: 0,0:47:30.39,0:47:34.06,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) receives a yellow card for infringement.
+Dialogue: 0,0:48:01.55,0:48:06.40,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+Dialogue: 0,0:48:10.72,0:48:18.28,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) receives a good pass just outside the box, unleashes a strike from a promising position, but the shot is blocked by the defender.
+Dialogue: 0,0:48:23.55,0:48:30.39,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) delivers a long ball, but it lacks enough power to reach his teammates and is intercepted by one of the defenders.
+Dialogue: 0,0:48:35.72,0:48:44.60,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:48:48.48,0:48:56.11,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] [PLAYER] ([TEAM]) attempts to find his teammate with a pass from outside the box, but the opposition's defence is quick to react and thwarts the attack.
+Dialogue: 0,0:49:01.65,0:49:06.50,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) looks to break free, but an opposing player clears the ball away.
+Dialogue: 0,0:49:10.81,0:49:16.74,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) goes on a solo run, but he fails to create a chance as an opposition player blocks him.
+Dialogue: 0,0:49:31.20,0:49:40.08,EventStyle,,0,0,0,,[EVENT - CORNER] [PLAYER] ([TEAM]) sends a lofted cross into the penalty area. Unfortunately for him, the opponent's defence deals with his cross comfortably and intercepts it.
+Dialogue: 0,0:49:43.70,0:49:49.22,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a cross into the box, but the opposition's defence clears the ball to safety.
+Dialogue: 0,0:49:53.87,0:49:58.81,FillerStyle,,0,0,0,,[BO SUNG] [PLAYER] ([TEAM]) sends a pass into the box, but his attempt is thwarted and cleared.
+Dialogue: 0,0:50:08.16,0:50:14.62,EventStyle,,0,0,0,,[EVENT - Y-CARD] [PLAYER] ([TEAM]) is booked after bringing down an opponent. [REFEREE] had an easy-decision to make.
+Dialogue: 0,0:50:23.52,0:50:29.09,EventStyle,,0,0,0,,[EVENT - WHISTLE] The referee blows his whistle for half-time, bringing to a close the first 45 minutes of the match.
+Dialogue: 0,0:50:42.24,0:50:42.95,EventStyle,,0,0,0,,[EVENT - OPEN-PLAY] The referee blows his whistle for half-time, bringing to a close the first 45 minutes of the match.
