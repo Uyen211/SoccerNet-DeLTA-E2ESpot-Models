@@ -1,0 +1,110 @@
+{
+  "device": "2x Tesla T4",
+  "warmup_games_excluded": 2,
+  "measured_games": 96,
+  "branch_a": {
+    "T_A_io_ms": {
+      "n": 96,
+      "min_ms": 13.51,
+      "max_ms": 48.86,
+      "mean_ms": 22.58,
+      "median_ms": 21.3,
+      "p95_ms": 34.52,
+      "std_ms": 6.37
+    },
+    "T_A_forward_ms": {
+      "n": 96,
+      "min_ms": 24.64,
+      "max_ms": 38.67,
+      "mean_ms": 30.42,
+      "median_ms": 30.29,
+      "p95_ms": 37.13,
+      "std_ms": 3.56
+    },
+    "T_A_nms_ms": {
+      "n": 96,
+      "min_ms": 2.41,
+      "max_ms": 5.74,
+      "mean_ms": 3.17,
+      "median_ms": 3.04,
+      "p95_ms": 4.09,
+      "std_ms": 0.51
+    },
+    "T_A_total_ms": {
+      "n": 96,
+      "min_ms": 41.81,
+      "max_ms": 83.76,
+      "mean_ms": 56.16,
+      "median_ms": 55.78,
+      "p95_ms": 69.3,
+      "std_ms": 7.85
+    }
+  },
+  "dvc_configs": {
+    "A_V2__B_V2__C2_gated__D1": {
+      "T_B_slice_ms": {
+        "n": 96,
+        "min_ms": 6.83,
+        "max_ms": 21.56,
+        "mean_ms": 12.99,
+        "median_ms": 12.85,
+        "p95_ms": 18.18,
+        "std_ms": 2.49
+      },
+      "T_B_visual_ms": {
+        "n": 96,
+        "min_ms": 21.54,
+        "max_ms": 70.4,
+        "mean_ms": 52.02,
+        "median_ms": 51.91,
+        "p95_ms": 65.3,
+        "std_ms": 9.25
+      },
+      "T_B_gpt_gen_ms": {
+        "n": 96,
+        "min_ms": 1149.94,
+        "max_ms": 4841.53,
+        "mean_ms": 3582.36,
+        "median_ms": 3678.78,
+        "p95_ms": 4455.41,
+        "std_ms": 654.87
+      },
+      "T_B_total_ms": {
+        "n": 96,
+        "min_ms": 1178.31,
+        "max_ms": 4914.47,
+        "mean_ms": 3647.38,
+        "median_ms": 3742.95,
+        "p95_ms": 4529.11,
+        "std_ms": 663.31
+      },
+      "T_pack_ms": {
+        "n": 96,
+        "min_ms": 0.93,
+        "max_ms": 3.76,
+        "mean_ms": 1.56,
+        "median_ms": 1.47,
+        "p95_ms": 2.23,
+        "std_ms": 0.4
+      },
+      "T_DVC_total_ms": {
+        "n": 96,
+        "min_ms": 1242.34,
+        "max_ms": 4973.23,
+        "mean_ms": 3705.1,
+        "median_ms": 3796.26,
+        "p95_ms": 4578.34,
+        "std_ms": 663.48
+      },
+      "ms_per_caption": {
+        "n": 96,
+        "min_ms": 21.04,
+        "max_ms": 60.23,
+        "mean_ms": 41.67,
+        "median_ms": 41.84,
+        "p95_ms": 51.94,
+        "std_ms": 7.12
+      }
+    }
+  }
+}
