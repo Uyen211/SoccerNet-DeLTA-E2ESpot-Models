@@ -1,0 +1,12 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.8946658022906802,
+    "val_loss": 0.8932924430285182,
+    "val_cider": null,
+    "val_dist2": null,
+    "lr_vis": 5e-05,
+    "lr_gpt": 5e-05,
+    "time_s": 235.0440719127655
+  }
+]
