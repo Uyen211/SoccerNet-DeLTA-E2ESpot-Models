@@ -1,0 +1,2454 @@
+{
+  "grid": [
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.15,
+      "F1_30s": 0.4649188514357054,
+      "Prec_30s": 0.33100260725290354,
+      "Rec_30s": 0.7808219178082192,
+      "F1_5s": 0.16163129421556388,
+      "spots_per_game": 183.43478260869566,
+      "total_spots": 16876,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 1493,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1884,
+          "exact_tp": 883,
+          "exact_prec_30s": 0.4687
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 1418,
+          "exact_tp": 642,
+          "exact_prec_30s": 0.4528
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 631,
+          "exact_tp": 318,
+          "exact_prec_30s": 0.504
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 174,
+          "exact_tp": 113,
+          "exact_prec_30s": 0.6494
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 921,
+          "exact_tp": 388,
+          "exact_prec_30s": 0.4213
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 161,
+          "exact_tp": 36,
+          "exact_prec_30s": 0.2236
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 39,
+          "exact_tp": 10,
+          "exact_prec_30s": 0.2564
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 7,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.4286
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 3,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 8,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.25
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 11628,
+          "exact_tp": 4627,
+          "exact_prec_30s": 0.3979
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.2,
+      "F1_30s": 0.5017090964746695,
+      "Prec_30s": 0.3950349481802844,
+      "Rec_30s": 0.6873077998322616,
+      "F1_5s": 0.16284883424315086,
+      "spots_per_game": 135.29347826086956,
+      "total_spots": 12447,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 1058,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1573,
+          "exact_tp": 789,
+          "exact_prec_30s": 0.5016
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 1159,
+          "exact_tp": 572,
+          "exact_prec_30s": 0.4935
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 489,
+          "exact_tp": 271,
+          "exact_prec_30s": 0.5542
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 172,
+          "exact_tp": 113,
+          "exact_prec_30s": 0.657
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 700,
+          "exact_tp": 314,
+          "exact_prec_30s": 0.4486
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 107,
+          "exact_tp": 27,
+          "exact_prec_30s": 0.2523
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 31,
+          "exact_tp": 9,
+          "exact_prec_30s": 0.2903
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 6,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.5
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 7,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.2857
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 8199,
+          "exact_tp": 3544,
+          "exact_prec_30s": 0.4322
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.25,
+      "F1_30s": 0.510260336906585,
+      "Prec_30s": 0.45414894777014503,
+      "Rec_30s": 0.5821917808219178,
+      "F1_5s": 0.15865237366003063,
+      "spots_per_game": 99.68478260869566,
+      "total_spots": 9171,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 768,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1259,
+          "exact_tp": 653,
+          "exact_prec_30s": 0.5187
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 927,
+          "exact_tp": 501,
+          "exact_prec_30s": 0.5405
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 387,
+          "exact_tp": 224,
+          "exact_prec_30s": 0.5788
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 171,
+          "exact_tp": 113,
+          "exact_prec_30s": 0.6608
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 495,
+          "exact_tp": 238,
+          "exact_prec_30s": 0.4808
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 71,
+          "exact_tp": 17,
+          "exact_prec_30s": 0.2394
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 26,
+          "exact_tp": 8,
+          "exact_prec_30s": 0.3077
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 5,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.4
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 5823,
+          "exact_tp": 2656,
+          "exact_prec_30s": 0.4561
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.3,
+      "F1_30s": 0.48998125991062425,
+      "Prec_30s": 0.5058035714285715,
+      "Rec_30s": 0.47511881464914735,
+      "F1_5s": 0.15092979674210752,
+      "spots_per_game": 73.04347826086956,
+      "total_spots": 6720,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 534,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 957,
+          "exact_tp": 518,
+          "exact_prec_30s": 0.5413
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 758,
+          "exact_tp": 445,
+          "exact_prec_30s": 0.5871
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 302,
+          "exact_tp": 180,
+          "exact_prec_30s": 0.596
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 168,
+          "exact_tp": 112,
+          "exact_prec_30s": 0.6667
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 341,
+          "exact_tp": 169,
+          "exact_prec_30s": 0.4956
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 40,
+          "exact_tp": 10,
+          "exact_prec_30s": 0.25
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 21,
+          "exact_tp": 6,
+          "exact_prec_30s": 0.2857
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 5,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.4
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 4124,
+          "exact_tp": 1989,
+          "exact_prec_30s": 0.4823
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.35,
+      "F1_30s": 0.44198895027624313,
+      "Prec_30s": 0.5509181969949917,
+      "Rec_30s": 0.36902432205759017,
+      "F1_5s": 0.13276410513979572,
+      "spots_per_game": 52.08695652173913,
+      "total_spots": 4792,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 356,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 677,
+          "exact_tp": 370,
+          "exact_prec_30s": 0.5465
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 621,
+          "exact_tp": 383,
+          "exact_prec_30s": 0.6167
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 230,
+          "exact_tp": 139,
+          "exact_prec_30s": 0.6043
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 166,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6687
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 227,
+          "exact_tp": 121,
+          "exact_prec_30s": 0.533
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 26,
+          "exact_tp": 6,
+          "exact_prec_30s": 0.2308
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 16,
+          "exact_tp": 5,
+          "exact_prec_30s": 0.3125
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 2822,
+          "exact_tp": 1444,
+          "exact_prec_30s": 0.5117
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.4,
+      "F1_30s": 0.3745012350370511,
+      "Prec_30s": 0.5845195729537367,
+      "Rec_30s": 0.2755102040816326,
+      "F1_5s": 0.1141934258027741,
+      "spots_per_game": 36.65217391304348,
+      "total_spots": 3372,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 231,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 460,
+          "exact_tp": 255,
+          "exact_prec_30s": 0.5543
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 497,
+          "exact_tp": 310,
+          "exact_prec_30s": 0.6237
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 164,
+          "exact_tp": 103,
+          "exact_prec_30s": 0.628
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 165,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6727
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 152,
+          "exact_tp": 84,
+          "exact_prec_30s": 0.5526
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 15,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 13,
+          "exact_tp": 4,
+          "exact_prec_30s": 0.3077
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 1900,
+          "exact_tp": 993,
+          "exact_prec_30s": 0.5226
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.45,
+      "F1_30s": 0.2892052698682533,
+      "Prec_30s": 0.6027457927369353,
+      "Rec_30s": 0.1902432205759016,
+      "F1_5s": 0.09392265193370167,
+      "spots_per_game": 24.543478260869566,
+      "total_spots": 2258,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 134,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 276,
+          "exact_tp": 162,
+          "exact_prec_30s": 0.587
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 401,
+          "exact_tp": 255,
+          "exact_prec_30s": 0.6359
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 114,
+          "exact_tp": 71,
+          "exact_prec_30s": 0.6228
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 163,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.681
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 89,
+          "exact_tp": 45,
+          "exact_prec_30s": 0.5056
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 9,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.2222
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 8,
+          "exact_tp": 1,
+          "exact_prec_30s": 0.125
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 1193,
+          "exact_tp": 622,
+          "exact_prec_30s": 0.5214
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 20,
+      "nms_mode": "actionness",
+      "thresh": 0.5,
+      "F1_30s": 0.2209181912323093,
+      "Prec_30s": 0.6245933636955108,
+      "Rec_30s": 0.13419066256639642,
+      "F1_5s": 0.07340927396156943,
+      "spots_per_game": 16.706521739130434,
+      "total_spots": 1537,
+      "a_mAP": 0.22959992705079585,
+      "a_mAP_30": 0.24382903701421568,
+      "a_mAP_tight": 0.03905292376563906,
+      "Spotting_mAP_at_5": 0.054818120586569305,
+      "Spotting_mAP_at_30": 0.24382903701421568,
+      "Spotting_mAP_at_60": 0.3268794984456349,
+      "fp_h1_0_10m": 74,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 163,
+          "exact_tp": 95,
+          "exact_prec_30s": 0.5828
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 298,
+          "exact_tp": 198,
+          "exact_prec_30s": 0.6644
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 76,
+          "exact_tp": 49,
+          "exact_prec_30s": 0.6447
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 163,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.681
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 52,
+          "exact_tp": 25,
+          "exact_prec_30s": 0.4808
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 5,
+          "exact_tp": 1,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 4,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 772,
+          "exact_tp": 398,
+          "exact_prec_30s": 0.5155
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.15,
+      "F1_30s": 0.4984189542184135,
+      "Prec_30s": 0.3707643008113452,
+      "Rec_30s": 0.7601341906625664,
+      "F1_5s": 0.15425507538609595,
+      "spots_per_game": 159.42391304347825,
+      "total_spots": 14667,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 1300,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1563,
+          "exact_tp": 729,
+          "exact_prec_30s": 0.4664
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 1173,
+          "exact_tp": 510,
+          "exact_prec_30s": 0.4348
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 523,
+          "exact_tp": 260,
+          "exact_prec_30s": 0.4971
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 171,
+          "exact_tp": 112,
+          "exact_prec_30s": 0.655
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 785,
+          "exact_tp": 332,
+          "exact_prec_30s": 0.4229
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 143,
+          "exact_tp": 35,
+          "exact_prec_30s": 0.2448
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 31,
+          "exact_tp": 10,
+          "exact_prec_30s": 0.3226
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 8,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.375
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 3,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 5,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.4
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 10261,
+          "exact_tp": 3995,
+          "exact_prec_30s": 0.3893
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.2,
+      "F1_30s": 0.5236790177592633,
+      "Prec_30s": 0.4307484220018034,
+      "Rec_30s": 0.6677383282079955,
+      "F1_5s": 0.15775049331286997,
+      "spots_per_game": 120.54347826086956,
+      "total_spots": 11090,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 954,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1337,
+          "exact_tp": 666,
+          "exact_prec_30s": 0.4981
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 959,
+          "exact_tp": 459,
+          "exact_prec_30s": 0.4786
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 418,
+          "exact_tp": 223,
+          "exact_prec_30s": 0.5335
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 170,
+          "exact_tp": 112,
+          "exact_prec_30s": 0.6588
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 618,
+          "exact_tp": 273,
+          "exact_prec_30s": 0.4417
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 98,
+          "exact_tp": 26,
+          "exact_prec_30s": 0.2653
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 28,
+          "exact_tp": 9,
+          "exact_prec_30s": 0.3214
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 7,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.4286
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 5,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.4
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 7447,
+          "exact_tp": 3159,
+          "exact_prec_30s": 0.4242
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.25,
+      "F1_30s": 0.5217952024761414,
+      "Prec_30s": 0.48431888915489585,
+      "Rec_30s": 0.5655577299412916,
+      "F1_5s": 0.1539850399793655,
+      "spots_per_game": 90.80434782608695,
+      "total_spots": 8354,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 707,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1098,
+          "exact_tp": 564,
+          "exact_prec_30s": 0.5137
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 787,
+          "exact_tp": 411,
+          "exact_prec_30s": 0.5222
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 340,
+          "exact_tp": 195,
+          "exact_prec_30s": 0.5735
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 170,
+          "exact_tp": 112,
+          "exact_prec_30s": 0.6588
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 451,
+          "exact_tp": 216,
+          "exact_prec_30s": 0.4789
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 65,
+          "exact_tp": 16,
+          "exact_prec_30s": 0.2462
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 25,
+          "exact_tp": 8,
+          "exact_prec_30s": 0.32
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 5408,
+          "exact_tp": 2438,
+          "exact_prec_30s": 0.4508
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.3,
+      "F1_30s": 0.49427679500520294,
+      "Prec_30s": 0.5277777777777778,
+      "Rec_30s": 0.46477495107632094,
+      "F1_5s": 0.14746543778801846,
+      "spots_per_game": 68.47826086956522,
+      "total_spots": 6300,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 505,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 889,
+          "exact_tp": 476,
+          "exact_prec_30s": 0.5354
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 648,
+          "exact_tp": 367,
+          "exact_prec_30s": 0.5664
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 272,
+          "exact_tp": 160,
+          "exact_prec_30s": 0.5882
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 168,
+          "exact_tp": 112,
+          "exact_prec_30s": 0.6667
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 317,
+          "exact_tp": 158,
+          "exact_prec_30s": 0.4984
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 38,
+          "exact_tp": 9,
+          "exact_prec_30s": 0.2368
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 20,
+          "exact_tp": 6,
+          "exact_prec_30s": 0.3
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 3941,
+          "exact_tp": 1894,
+          "exact_prec_30s": 0.4806
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.35,
+      "F1_30s": 0.44283400119362265,
+      "Prec_30s": 0.5676502732240437,
+      "Rec_30s": 0.363013698630137,
+      "F1_5s": 0.13044590331656578,
+      "spots_per_game": 49.72826086956522,
+      "total_spots": 4575,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 350,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 646,
+          "exact_tp": 352,
+          "exact_prec_30s": 0.5449
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 550,
+          "exact_tp": 329,
+          "exact_prec_30s": 0.5982
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 213,
+          "exact_tp": 126,
+          "exact_prec_30s": 0.5915
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 166,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6687
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 215,
+          "exact_tp": 116,
+          "exact_prec_30s": 0.5395
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 25,
+          "exact_tp": 5,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 15,
+          "exact_tp": 5,
+          "exact_prec_30s": 0.3333
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 2739,
+          "exact_tp": 1401,
+          "exact_prec_30s": 0.5115
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.4,
+      "F1_30s": 0.3734280503023903,
+      "Prec_30s": 0.596077229543365,
+      "Rec_30s": 0.27187587363712606,
+      "F1_5s": 0.112316405875012,
+      "spots_per_game": 35.46739130434783,
+      "total_spots": 3263,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 227,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 447,
+          "exact_tp": 247,
+          "exact_prec_30s": 0.5526
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 450,
+          "exact_tp": 272,
+          "exact_prec_30s": 0.6044
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 151,
+          "exact_tp": 92,
+          "exact_prec_30s": 0.6093
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 165,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6727
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 149,
+          "exact_tp": 83,
+          "exact_prec_30s": 0.557
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 15,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 11,
+          "exact_tp": 4,
+          "exact_prec_30s": 0.3636
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 1870,
+          "exact_tp": 978,
+          "exact_prec_30s": 0.523
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.45,
+      "F1_30s": 0.2868756016686277,
+      "Prec_30s": 0.6109339407744875,
+      "Rec_30s": 0.187447581772435,
+      "F1_5s": 0.09198844796234892,
+      "spots_per_game": 23.858695652173914,
+      "total_spots": 2195,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 132,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 269,
+          "exact_tp": 158,
+          "exact_prec_30s": 0.5874
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 370,
+          "exact_tp": 231,
+          "exact_prec_30s": 0.6243
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 107,
+          "exact_tp": 64,
+          "exact_prec_30s": 0.5981
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 163,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.681
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 88,
+          "exact_tp": 45,
+          "exact_prec_30s": 0.5114
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 9,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.2222
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 6,
+          "exact_tp": 1,
+          "exact_prec_30s": 0.1667
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 1179,
+          "exact_tp": 615,
+          "exact_prec_30s": 0.5216
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 25,
+      "nms_mode": "actionness",
+      "thresh": 0.5,
+      "F1_30s": 0.21945309795777085,
+      "Prec_30s": 0.628552544613351,
+      "Rec_30s": 0.13293262510483644,
+      "F1_5s": 0.07245875158647745,
+      "spots_per_game": 16.445652173913043,
+      "total_spots": 1513,
+      "a_mAP": 0.22287978121302368,
+      "a_mAP_30": 0.23925510210215706,
+      "a_mAP_tight": 0.03781187842223743,
+      "Spotting_mAP_at_5": 0.05167767453029654,
+      "Spotting_mAP_at_30": 0.23925510210215706,
+      "Spotting_mAP_at_60": 0.3162318175380249,
+      "fp_h1_0_10m": 73,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 158,
+          "exact_tp": 92,
+          "exact_prec_30s": 0.5823
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 290,
+          "exact_tp": 192,
+          "exact_prec_30s": 0.6621
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 73,
+          "exact_tp": 46,
+          "exact_prec_30s": 0.6301
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 163,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.681
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 51,
+          "exact_tp": 25,
+          "exact_prec_30s": 0.4902
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 5,
+          "exact_tp": 1,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 3,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 766,
+          "exact_tp": 396,
+          "exact_prec_30s": 0.517
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.15,
+      "F1_30s": 0.5194448531214751,
+      "Prec_30s": 0.4000906549822467,
+      "Rec_30s": 0.7402851551579536,
+      "F1_5s": 0.15075278309057918,
+      "spots_per_game": 143.8804347826087,
+      "total_spots": 13237,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 1188,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1380,
+          "exact_tp": 646,
+          "exact_prec_30s": 0.4681
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 1051,
+          "exact_tp": 450,
+          "exact_prec_30s": 0.4282
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 469,
+          "exact_tp": 232,
+          "exact_prec_30s": 0.4947
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 169,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6568
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 693,
+          "exact_tp": 291,
+          "exact_prec_30s": 0.4199
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 136,
+          "exact_tp": 32,
+          "exact_prec_30s": 0.2353
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 30,
+          "exact_tp": 10,
+          "exact_prec_30s": 0.3333
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 8,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.375
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 3,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 9293,
+          "exact_tp": 3562,
+          "exact_prec_30s": 0.3833
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.2,
+      "F1_30s": 0.5350406644748226,
+      "Prec_30s": 0.4554649906707257,
+      "Rec_30s": 0.6483086385239027,
+      "F1_5s": 0.15458268443213938,
+      "spots_per_game": 110.68478260869566,
+      "total_spots": 10183,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 871,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1192,
+          "exact_tp": 595,
+          "exact_prec_30s": 0.4992
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 865,
+          "exact_tp": 410,
+          "exact_prec_30s": 0.474
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 381,
+          "exact_tp": 205,
+          "exact_prec_30s": 0.5381
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 168,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6607
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 559,
+          "exact_tp": 247,
+          "exact_prec_30s": 0.4419
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 88,
+          "exact_tp": 23,
+          "exact_prec_30s": 0.2614
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 27,
+          "exact_tp": 9,
+          "exact_prec_30s": 0.3333
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 7,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.4286
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 2,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 6889,
+          "exact_tp": 2913,
+          "exact_prec_30s": 0.4228
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.25,
+      "F1_30s": 0.5259934766691075,
+      "Prec_30s": 0.5020968356843309,
+      "Rec_30s": 0.5522784456248253,
+      "F1_5s": 0.15176729015509552,
+      "spots_per_game": 85.53260869565217,
+      "total_spots": 7869,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 665,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 1006,
+          "exact_tp": 518,
+          "exact_prec_30s": 0.5149
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 714,
+          "exact_tp": 366,
+          "exact_prec_30s": 0.5126
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 316,
+          "exact_tp": 179,
+          "exact_prec_30s": 0.5665
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 168,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6607
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 427,
+          "exact_tp": 205,
+          "exact_prec_30s": 0.4801
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 59,
+          "exact_tp": 13,
+          "exact_prec_30s": 0.2203
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 23,
+          "exact_tp": 8,
+          "exact_prec_30s": 0.3478
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 5146,
+          "exact_tp": 2320,
+          "exact_prec_30s": 0.4508
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.3,
+      "F1_30s": 0.49522365428354814,
+      "Prec_30s": 0.5410868124585818,
+      "Rec_30s": 0.4565278166060945,
+      "F1_5s": 0.14480667172100076,
+      "spots_per_game": 65.6086956521739,
+      "total_spots": 6036,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 485,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 832,
+          "exact_tp": 442,
+          "exact_prec_30s": 0.5312
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 602,
+          "exact_tp": 336,
+          "exact_prec_30s": 0.5581
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 256,
+          "exact_tp": 150,
+          "exact_prec_30s": 0.5859
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 166,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.6687
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 303,
+          "exact_tp": 147,
+          "exact_prec_30s": 0.4851
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 36,
+          "exact_tp": 9,
+          "exact_prec_30s": 0.25
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 18,
+          "exact_tp": 6,
+          "exact_prec_30s": 0.3333
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 4,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.5
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 3816,
+          "exact_tp": 1832,
+          "exact_prec_30s": 0.4801
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.35,
+      "F1_30s": 0.4416839199447895,
+      "Prec_30s": 0.5768364127985579,
+      "Rec_30s": 0.3578417668437238,
+      "F1_5s": 0.12853692201518288,
+      "spots_per_game": 48.23913043478261,
+      "total_spots": 4438,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 338,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 617,
+          "exact_tp": 336,
+          "exact_prec_30s": 0.5446
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 517,
+          "exact_tp": 305,
+          "exact_prec_30s": 0.5899
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 200,
+          "exact_tp": 118,
+          "exact_prec_30s": 0.59
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 165,
+          "exact_tp": 110,
+          "exact_prec_30s": 0.6667
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 211,
+          "exact_tp": 111,
+          "exact_prec_30s": 0.5261
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 23,
+          "exact_tp": 5,
+          "exact_prec_30s": 0.2174
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 14,
+          "exact_tp": 5,
+          "exact_prec_30s": 0.3571
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 2685,
+          "exact_tp": 1375,
+          "exact_prec_30s": 0.5121
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.4,
+      "F1_30s": 0.37171561051004637,
+      "Prec_30s": 0.6016260162601627,
+      "Rec_30s": 0.26894045289348617,
+      "F1_5s": 0.11089644513137559,
+      "spots_per_game": 34.76086956521739,
+      "total_spots": 3198,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 225,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 434,
+          "exact_tp": 242,
+          "exact_prec_30s": 0.5576
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 427,
+          "exact_tp": 255,
+          "exact_prec_30s": 0.5972
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 145,
+          "exact_tp": 87,
+          "exact_prec_30s": 0.6
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 164,
+          "exact_tp": 110,
+          "exact_prec_30s": 0.6707
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 148,
+          "exact_tp": 81,
+          "exact_prec_30s": 0.5473
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 15,
+          "exact_tp": 3,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 11,
+          "exact_tp": 4,
+          "exact_prec_30s": 0.3636
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 1,
+          "exact_tp": 1,
+          "exact_prec_30s": 1.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 1849,
+          "exact_tp": 966,
+          "exact_prec_30s": 0.5224
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.45,
+      "F1_30s": 0.2850707850707851,
+      "Prec_30s": 0.6124423963133641,
+      "Rec_30s": 0.18577019849035506,
+      "F1_5s": 0.09116259116259116,
+      "spots_per_game": 23.58695652173913,
+      "total_spots": 2170,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 132,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 263,
+          "exact_tp": 154,
+          "exact_prec_30s": 0.5856
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 360,
+          "exact_tp": 221,
+          "exact_prec_30s": 0.6139
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 104,
+          "exact_tp": 62,
+          "exact_prec_30s": 0.5962
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 162,
+          "exact_tp": 110,
+          "exact_prec_30s": 0.679
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 88,
+          "exact_tp": 45,
+          "exact_prec_30s": 0.5114
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 9,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.2222
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 6,
+          "exact_tp": 1,
+          "exact_prec_30s": 0.1667
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 1174,
+          "exact_tp": 611,
+          "exact_prec_30s": 0.5204
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    },
+    {
+      "W_nms": 30,
+      "nms_mode": "actionness",
+      "thresh": 0.5,
+      "F1_30s": 0.21788354898336415,
+      "Prec_30s": 0.6278295605858855,
+      "Rec_30s": 0.13181436958344983,
+      "F1_5s": 0.07231977818853974,
+      "spots_per_game": 16.32608695652174,
+      "total_spots": 1502,
+      "a_mAP": 0.22293513492957262,
+      "a_mAP_30": 0.23881257384837482,
+      "a_mAP_tight": 0.03768000927138039,
+      "Spotting_mAP_at_5": 0.05186222496400972,
+      "Spotting_mAP_at_30": 0.23881257384837482,
+      "Spotting_mAP_at_60": 0.31885080779399577,
+      "fp_h1_0_10m": 73,
+      "per_class_exact_30s": {
+        "corner": {
+          "gt": 838,
+          "pred": 157,
+          "exact_tp": 92,
+          "exact_prec_30s": 0.586
+        },
+        "substitution": {
+          "gt": 513,
+          "pred": 285,
+          "exact_tp": 187,
+          "exact_prec_30s": 0.6561
+        },
+        "y-card": {
+          "gt": 339,
+          "pred": 72,
+          "exact_tp": 45,
+          "exact_prec_30s": 0.625
+        },
+        "whistle": {
+          "gt": 274,
+          "pred": 162,
+          "exact_tp": 110,
+          "exact_prec_30s": 0.679
+        },
+        "soccer-ball": {
+          "gt": 302,
+          "pred": 51,
+          "exact_tp": 25,
+          "exact_prec_30s": 0.4902
+        },
+        "injury": {
+          "gt": 88,
+          "pred": 5,
+          "exact_tp": 1,
+          "exact_prec_30s": 0.2
+        },
+        "penalty": {
+          "gt": 28,
+          "pred": 3,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "yr-card": {
+          "gt": 8,
+          "pred": 1,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "r-card": {
+          "gt": 12,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "soccer-ball-own": {
+          "gt": 3,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        },
+        "penalty-missed": {
+          "gt": 8,
+          "pred": 3,
+          "exact_tp": 2,
+          "exact_prec_30s": 0.6667
+        },
+        "<open-play>": {
+          "gt": 4741,
+          "pred": 763,
+          "exact_tp": 393,
+          "exact_prec_30s": 0.5151
+        },
+        "comments": {
+          "gt": 0,
+          "pred": 0,
+          "exact_tp": 0,
+          "exact_prec_30s": 0.0
+        }
+      }
+    }
+  ],
+  "selected_valid": {
+    "W_nms": 30,
+    "nms_mode": "actionness",
+    "thresh": 0.25,
+    "F1_30s": 0.5259934766691075,
+    "Prec_30s": 0.5020968356843309,
+    "Rec_30s": 0.5522784456248253,
+    "F1_5s": 0.15176729015509552,
+    "spots_per_game": 85.53260869565217,
+    "total_spots": 7869,
+    "a_mAP": 0.22293513492957262,
+    "a_mAP_30": 0.23881257384837482,
+    "a_mAP_tight": 0.03768000927138039,
+    "Spotting_mAP_at_5": 0.05186222496400972,
+    "Spotting_mAP_at_30": 0.23881257384837482,
+    "Spotting_mAP_at_60": 0.31885080779399577,
+    "fp_h1_0_10m": 665,
+    "per_class_exact_30s": {
+      "corner": {
+        "gt": 838,
+        "pred": 1006,
+        "exact_tp": 518,
+        "exact_prec_30s": 0.5149
+      },
+      "substitution": {
+        "gt": 513,
+        "pred": 714,
+        "exact_tp": 366,
+        "exact_prec_30s": 0.5126
+      },
+      "y-card": {
+        "gt": 339,
+        "pred": 316,
+        "exact_tp": 179,
+        "exact_prec_30s": 0.5665
+      },
+      "whistle": {
+        "gt": 274,
+        "pred": 168,
+        "exact_tp": 111,
+        "exact_prec_30s": 0.6607
+      },
+      "soccer-ball": {
+        "gt": 302,
+        "pred": 427,
+        "exact_tp": 205,
+        "exact_prec_30s": 0.4801
+      },
+      "injury": {
+        "gt": 88,
+        "pred": 59,
+        "exact_tp": 13,
+        "exact_prec_30s": 0.2203
+      },
+      "penalty": {
+        "gt": 28,
+        "pred": 23,
+        "exact_tp": 8,
+        "exact_prec_30s": 0.3478
+      },
+      "yr-card": {
+        "gt": 8,
+        "pred": 1,
+        "exact_tp": 0,
+        "exact_prec_30s": 0.0
+      },
+      "r-card": {
+        "gt": 12,
+        "pred": 4,
+        "exact_tp": 2,
+        "exact_prec_30s": 0.5
+      },
+      "soccer-ball-own": {
+        "gt": 3,
+        "pred": 1,
+        "exact_tp": 0,
+        "exact_prec_30s": 0.0
+      },
+      "penalty-missed": {
+        "gt": 8,
+        "pred": 4,
+        "exact_tp": 2,
+        "exact_prec_30s": 0.5
+      },
+      "<open-play>": {
+        "gt": 4741,
+        "pred": 5146,
+        "exact_tp": 2320,
+        "exact_prec_30s": 0.4508
+      },
+      "comments": {
+        "gt": 0,
+        "pred": 0,
+        "exact_tp": 0,
+        "exact_prec_30s": 0.0
+      }
+    }
+  }
+}
