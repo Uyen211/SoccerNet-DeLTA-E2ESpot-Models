@@ -1,0 +1,41 @@
+{
+  "exp_id": "branch_b_v2",
+  "completed": true,
+  "best_epoch": 13,
+  "best_val_cider": 0.4634703449354484,
+  "best_val_loss": 0.31494342415992704,
+  "test_oracle_C1": {
+    "Bleu_1": 0.284500710815015,
+    "Bleu_2": 0.17520527933989308,
+    "Bleu_3": 0.11158546863366714,
+    "Bleu_4": 0.08123111160311132,
+    "METEOR": 0.24015931642685234,
+    "ROUGE_L": 0.2583163991446835,
+    "CIDEr": 0.40712663036262065,
+    "Distinct_1": 0.006211727090445998,
+    "Distinct_2": 0.018655757368060317,
+    "Max_Rep_Rate": 0.07023809523809524,
+    "Unique_Captions": 492,
+    "Trunc_Rate": 0.0,
+    "Distinct_2_per_match": 0.3742643770948717,
+    "Within_Match_Dup_Pct": 39.14,
+    "Adjacent_Repeat_Pct": 13.7
+  },
+  "test_oracle_C2": {
+    "Bleu_1": 0.2991758264841615,
+    "Bleu_2": 0.1911018414447729,
+    "Bleu_3": 0.1268344564352021,
+    "Bleu_4": 0.0946287449359712,
+    "METEOR": 0.2577290623021857,
+    "ROUGE_L": 0.2782512722914014,
+    "CIDEr": 0.5018995588529241,
+    "Distinct_1": 0.0065750068064252655,
+    "Distinct_2": 0.020027267508610794,
+    "Max_Rep_Rate": 0.061243386243386246,
+    "Unique_Captions": 537,
+    "Trunc_Rate": 0.0,
+    "Distinct_2_per_match": 0.3885367045097752,
+    "Within_Match_Dup_Pct": 35.36,
+    "Adjacent_Repeat_Pct": 4.53
+  }
+}
