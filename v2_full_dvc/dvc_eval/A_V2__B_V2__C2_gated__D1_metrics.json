@@ -1,0 +1,63 @@
+{
+  "combo_id": "A_V2__B_V2__C2_gated__D1",
+  "prompt_strategy": "C2_gated",
+  "decode_mode": "D1",
+  "n_captions": 8606,
+  "at_30s": {
+    "Bleu_1": 0.3814316225964705,
+    "Bleu_2": 0.31333526771858505,
+    "Bleu_3": 0.2722948471090036,
+    "Bleu_4": 0.24134582637942606,
+    "METEOR": 0.24021188023042417,
+    "ROUGE_L": 0.33507395019449904,
+    "CIDEr": 0.37579761316044147,
+    "Recall": 0.7585798314217659,
+    "Precision": 0.7080327025755145
+  },
+  "at_5s": {
+    "Bleu_1": 0.1256811387110325,
+    "Bleu_2": 0.10362824205147636,
+    "Bleu_3": 0.0898673727692964,
+    "Bleu_4": 0.07924234644983363,
+    "METEOR": 0.157939849376159,
+    "ROUGE_L": 0.10804907287802727,
+    "CIDEr": 0.2662417562877991,
+    "Recall": 0.27519830612117924,
+    "Precision": 0.23105048130416325
+  },
+  "SODA": {
+    "SODA_Bleu_1_precision": 0.16112238232605108,
+    "SODA_Bleu_1_recall": 0.18577436187009957,
+    "SODA_Bleu_1_f1": 0.17019064466688222,
+    "SODA_Bleu_2_precision": 0.13479811884490303,
+    "SODA_Bleu_2_recall": 0.15543910969879368,
+    "SODA_Bleu_2_f1": 0.1423920403041716,
+    "SODA_Bleu_3_precision": 0.11813642025128115,
+    "SODA_Bleu_3_recall": 0.13624837180647387,
+    "SODA_Bleu_3_f1": 0.12480219953900804,
+    "SODA_Bleu_4_precision": 0.10327613414376208,
+    "SODA_Bleu_4_recall": 0.11926586861979523,
+    "SODA_Bleu_4_f1": 0.10917698416261919,
+    "SODA_METEOR_precision": 0.10646791569635199,
+    "SODA_METEOR_recall": 0.12283528420123335,
+    "SODA_METEOR_f1": 0.11249567941896696,
+    "SODA_ROUGE_L_precision": 0.1670313106441256,
+    "SODA_ROUGE_L_recall": 0.19253644461303596,
+    "SODA_ROUGE_L_f1": 0.17639599706691766,
+    "SODA_CIDEr_precision": 0.0,
+    "SODA_CIDEr_recall": 0.0,
+    "SODA_CIDEr_f1": 0.0,
+    "SODA_c": 0.11249567941896696
+  },
+  "diversity": {
+    "Distinct_1": 0.005158105920707658,
+    "Distinct_2": 0.015673135705980366,
+    "Max_Rep_Rate": 0.08122240297466883,
+    "Unique_Captions": 542,
+    "Trunc_Rate": 0.0,
+    "Distinct_2_per_match": 0.34727231388598073,
+    "Within_Match_Dup_Pct": 37.2,
+    "Adjacent_Repeat_Pct": 5.5,
+    "Half_Hallucinations": 79
+  }
+}
