@@ -1,0 +1,21 @@
+# Heavy checkpoints, submission archives, and demo videos live on GitHub Releases
+*.pth
+*.pt
+*.pth.tar
+*.tar
+*.ckpt
+*.bin
+*.safetensors
+*.zip
+*.mp4
+*.mkv
+
+# Extracted per-match test result trees (archived in Release .zip assets)
+results_spotting_test/
+results_dense_captioning_test/
+*results_dense_captioning*_test/
+
+# OS & Python cache
+.DS_Store
+Thumbs.db
+__pycache__/
