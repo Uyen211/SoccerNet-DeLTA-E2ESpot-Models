@@ -1,0 +1,43 @@
+{
+  "run_tag": "E1a_sym15_s1orig",
+  "pre_sec": 15.0,
+  "post_sec": 15.0,
+  "use_fn_mask": false,
+  "epochs": 8,
+  "best_loss": 2.6242,
+  "train_sec": 183.1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.9687
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.2943
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.1191
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.9849
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.8688
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.7615
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.6791
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.6242
+    }
+  ]
+}
