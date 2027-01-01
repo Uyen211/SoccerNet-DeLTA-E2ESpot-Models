@@ -1,0 +1,43 @@
+{
+  "run_tag": "E1c_asym22_8_s1fn80",
+  "pre_sec": 22.0,
+  "post_sec": 8.0,
+  "use_fn_mask": true,
+  "epochs": 8,
+  "best_loss": 2.4566,
+  "train_sec": 139.7,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.8512
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.1511
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.969
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.8264
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.706
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.5998
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.5105
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.4566
+    }
+  ]
+}
