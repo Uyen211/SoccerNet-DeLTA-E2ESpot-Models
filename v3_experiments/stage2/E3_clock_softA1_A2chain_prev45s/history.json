@@ -1,0 +1,9 @@
+{
+  "run_tag": "E3_clock_softA1_A2chain_prev45s",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6161
+    }
+  ]
+}
