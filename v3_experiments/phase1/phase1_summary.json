@@ -1,0 +1,43 @@
+{
+  "winner_tag": "E1b_sym15_s1fn80",
+  "winner_window": [
+    15.0,
+    15.0
+  ],
+  "winner_fn_mask": true,
+  "comparison": {
+    "E1a_sym15_s1orig": {
+      "Oracle_CIDEr": 0.3948,
+      "Oracle_METEOR": 0.2526,
+      "E2E_CIDEr_30": 0.3274,
+      "E2E_METEOR_30": 0.2354,
+      "E2E_CIDEr_5": 0.2434,
+      "SODA_c": 0.1074,
+      "Distinct_2": 0.0137,
+      "Within_Match_Dup_Pct": 31.57,
+      "Half_Hallucinations": 68
+    },
+    "E1b_sym15_s1fn80": {
+      "Oracle_CIDEr": 0.4078,
+      "Oracle_METEOR": 0.2525,
+      "E2E_CIDEr_30": 0.3397,
+      "E2E_METEOR_30": 0.2355,
+      "E2E_CIDEr_5": 0.255,
+      "SODA_c": 0.1079,
+      "Distinct_2": 0.0135,
+      "Within_Match_Dup_Pct": 31.99,
+      "Half_Hallucinations": 59
+    },
+    "E1c_asym22_8_s1fn80": {
+      "Oracle_CIDEr": 0.4233,
+      "Oracle_METEOR": 0.2528,
+      "E2E_CIDEr_30": 0.3226,
+      "E2E_METEOR_30": 0.2332,
+      "E2E_CIDEr_5": 0.236,
+      "SODA_c": 0.1059,
+      "Distinct_2": 0.0137,
+      "Within_Match_Dup_Pct": 32.71,
+      "Half_Hallucinations": 45
+    }
+  }
+}
