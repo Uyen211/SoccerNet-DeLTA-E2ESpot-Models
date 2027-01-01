@@ -1,0 +1,28 @@
+{
+  "decision": "KEEP_E3_PREV_45S",
+  "best_v3_tag": "E3_clock_softA1_A2chain_prev45s",
+  "best_v3_mode": "P3_clock_a2_prev",
+  "p2_winner_ref": {
+    "Oracle_CIDEr": 0.3964,
+    "Oracle_METEOR": 0.2495,
+    "E2E_CIDEr_30": 0.3383,
+    "E2E_METEOR_30": 0.2328,
+    "E2E_CIDEr_5": 0.2488,
+    "SODA_c": 0.1071,
+    "Distinct_2": 0.0161,
+    "Within_Match_Dup_Pct": 30.47,
+    "Half_Hallucinations": 32
+  },
+  "e3_metrics": {
+    "Oracle_CIDEr": 0.3991,
+    "Oracle_METEOR": 0.2506,
+    "E2E_CIDEr_30": 0.3396,
+    "E2E_METEOR_30": 0.2311,
+    "E2E_CIDEr_5": 0.2468,
+    "SODA_c": 0.1059,
+    "Distinct_2": 0.0158,
+    "Within_Match_Dup_Pct": 30.78,
+    "Adjacent_Repeat_Pct": 3.37,
+    "Half_Hallucinations": 31
+  }
+}
