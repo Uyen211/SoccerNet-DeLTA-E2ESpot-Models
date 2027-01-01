@@ -1,0 +1,226 @@
+{
+  "experiment_scope": "v3-experiments (Low-Epoch Screening on 281 Train / 92 Valid; 98 Test LOCKED)",
+  "integrity_audit": {
+    "sn_caption_splits": {
+      "train": 281,
+      "valid": 92,
+      "test_locked": 98
+    },
+    "sn_v2_splits": {
+      "train": 300,
+      "valid": 100,
+      "test": 100
+    },
+    "cross_split_mismatch_count": 0,
+    "train_valid_missing_files": 0,
+    "feature_dim_verified": 736,
+    "fps_e2e": 2.0833333333333335,
+    "test_set_locked": true
+  },
+  "a2_sanity_check_valid": {
+    "Prec@3s": 0.6073,
+    "Rec@3s": 0.71,
+    "F1@3s": 0.6547
+  },
+  "phase1": {
+    "winner_tag": "E1b_sym15_s1fn80",
+    "winner_window": [
+      15.0,
+      15.0
+    ],
+    "winner_fn_mask": true,
+    "comparison": {
+      "E1a_sym15_s1orig": {
+        "Oracle_CIDEr": 0.3948,
+        "Oracle_METEOR": 0.2526,
+        "E2E_CIDEr_30": 0.3274,
+        "E2E_METEOR_30": 0.2354,
+        "E2E_CIDEr_5": 0.2434,
+        "SODA_c": 0.1074,
+        "Distinct_2": 0.0137,
+        "Within_Match_Dup_Pct": 31.57,
+        "Half_Hallucinations": 68
+      },
+      "E1b_sym15_s1fn80": {
+        "Oracle_CIDEr": 0.4078,
+        "Oracle_METEOR": 0.2525,
+        "E2E_CIDEr_30": 0.3397,
+        "E2E_METEOR_30": 0.2355,
+        "E2E_CIDEr_5": 0.255,
+        "SODA_c": 0.1079,
+        "Distinct_2": 0.0135,
+        "Within_Match_Dup_Pct": 31.99,
+        "Half_Hallucinations": 59
+      },
+      "E1c_asym22_8_s1fn80": {
+        "Oracle_CIDEr": 0.4233,
+        "Oracle_METEOR": 0.2528,
+        "E2E_CIDEr_30": 0.3226,
+        "E2E_METEOR_30": 0.2332,
+        "E2E_CIDEr_5": 0.236,
+        "SODA_c": 0.1059,
+        "Distinct_2": 0.0137,
+        "Within_Match_Dup_Pct": 32.71,
+        "Half_Hallucinations": 45
+      }
+    }
+  },
+  "phase2": {
+    "winner_tag": "E2b_clock_softA1_A2chain",
+    "winner_prompt_mode": "P2b_clock_a2",
+    "base_p1_tag": "E1b_sym15_s1fn80",
+    "comparison": {
+      "E2a_clock_softA1": {
+        "Oracle_CIDEr": 0.3753,
+        "Oracle_METEOR": 0.2458,
+        "E2E_CIDEr_30": 0.3473,
+        "E2E_METEOR_30": 0.2328,
+        "E2E_CIDEr_5": 0.2439,
+        "SODA_c": 0.1065,
+        "Distinct_2": 0.0155,
+        "Within_Match_Dup_Pct": 34.84,
+        "Half_Hallucinations": 42
+      },
+      "E2b_clock_softA1_A2chain": {
+        "Oracle_CIDEr": 0.3964,
+        "Oracle_METEOR": 0.2495,
+        "E2E_CIDEr_30": 0.3383,
+        "E2E_METEOR_30": 0.2328,
+        "E2E_CIDEr_5": 0.2488,
+        "SODA_c": 0.1071,
+        "Distinct_2": 0.0161,
+        "Within_Match_Dup_Pct": 30.47,
+        "Half_Hallucinations": 32
+      }
+    }
+  },
+  "phase3": {
+    "decision": "KEEP_E3_PREV_45S",
+    "best_v3_tag": "E3_clock_softA1_A2chain_prev45s",
+    "best_v3_mode": "P3_clock_a2_prev",
+    "p2_winner_ref": {
+      "Oracle_CIDEr": 0.3964,
+      "Oracle_METEOR": 0.2495,
+      "E2E_CIDEr_30": 0.3383,
+      "E2E_METEOR_30": 0.2328,
+      "E2E_CIDEr_5": 0.2488,
+      "SODA_c": 0.1071,
+      "Distinct_2": 0.0161,
+      "Within_Match_Dup_Pct": 30.47,
+      "Half_Hallucinations": 32
+    },
+    "e3_metrics": {
+      "Oracle_CIDEr": 0.3991,
+      "Oracle_METEOR": 0.2506,
+      "E2E_CIDEr_30": 0.3396,
+      "E2E_METEOR_30": 0.2311,
+      "E2E_CIDEr_5": 0.2468,
+      "SODA_c": 0.1059,
+      "Distinct_2": 0.0158,
+      "Within_Match_Dup_Pct": 30.78,
+      "Adjacent_Repeat_Pct": 3.37,
+      "Half_Hallucinations": 31
+    }
+  },
+  "phase4": {
+    "best_v3_branch_b": "E3_clock_softA1_A2chain_prev45s",
+    "GF0_V2_blind": {
+      "mode": "GF0_V2_blind",
+      "Total_Major_Events": 7865,
+      "Total_GapFill_Events": 47724,
+      "GapFill_Per_Match_Mean": 518.74,
+      "GapFill_Per_Match_Min": 338,
+      "GapFill_Per_Match_Max": 577,
+      "GapFill_Share_Pct": 85.85,
+      "Goal_Score_Leak_Count": 290,
+      "A2_Action_Keyword_Match_Pct": 0.0,
+      "Latency_Sec_Per_Game": 16.08,
+      "full_stream_quality": {
+        "Distinct_1": 0.0011,
+        "Distinct_2": 0.0038,
+        "Max_Rep_Rate": 0.0908,
+        "Unique_Captions": 1350,
+        "Trunc_Rate": 0.0019,
+        "Avg_Words": 18.83,
+        "Injury_Scare_Count": 1460,
+        "Injury_Scare_Pct": 2.63,
+        "Distinct_2_per_match": 0.128,
+        "Within_Match_Dup_Pct": 70.25,
+        "Adjacent_Repeat_Pct": 15.88,
+        "Half_Hallucinations": 185,
+        "Dedup_300s_Leak_Count": 31626,
+        "Dedup_300s_Leak_Pct": 56.89
+      },
+      "gapfill_only_quality": {
+        "Distinct_1": 0.0013,
+        "Distinct_2": 0.0042,
+        "Max_Rep_Rate": 0.0998,
+        "Unique_Captions": 1175,
+        "Trunc_Rate": 0.0012,
+        "Avg_Words": 18.5,
+        "Injury_Scare_Count": 1408,
+        "Injury_Scare_Pct": 2.95,
+        "Distinct_2_per_match": 0.1397,
+        "Within_Match_Dup_Pct": 69.69,
+        "Adjacent_Repeat_Pct": 15.57,
+        "Half_Hallucinations": 145,
+        "Dedup_300s_Leak_Count": 26097,
+        "Dedup_300s_Leak_Pct": 54.68
+      }
+    },
+    "GF1_V3": {
+      "mode": "GF1_V3",
+      "Total_Major_Events": 7865,
+      "Total_GapFill_Events": 1842,
+      "GapFill_Per_Match_Mean": 20.02,
+      "GapFill_Per_Match_Min": 8,
+      "GapFill_Per_Match_Max": 32,
+      "GapFill_Share_Pct": 18.98,
+      "Goal_Score_Leak_Count": 1,
+      "A2_Action_Keyword_Match_Pct": 52.71,
+      "Latency_Sec_Per_Game": 3.18,
+      "full_stream_quality": {
+        "Distinct_1": 0.0047,
+        "Distinct_2": 0.0145,
+        "Max_Rep_Rate": 0.0349,
+        "Unique_Captions": 699,
+        "Trunc_Rate": 0.0069,
+        "Avg_Words": 20.44,
+        "Injury_Scare_Count": 105,
+        "Injury_Scare_Pct": 1.08,
+        "Distinct_2_per_match": 0.3639,
+        "Within_Match_Dup_Pct": 33.22,
+        "Adjacent_Repeat_Pct": 2.66,
+        "Half_Hallucinations": 34,
+        "Dedup_300s_Leak_Count": 1485,
+        "Dedup_300s_Leak_Pct": 15.3
+      },
+      "gapfill_only_quality": {
+        "Distinct_1": 0.0218,
+        "Distinct_2": 0.0586,
+        "Max_Rep_Rate": 0.0603,
+        "Unique_Captions": 256,
+        "Trunc_Rate": 0.0005,
+        "Avg_Words": 17.03,
+        "Injury_Scare_Count": 36,
+        "Injury_Scare_Pct": 1.95,
+        "Distinct_2_per_match": 0.6807,
+        "Within_Match_Dup_Pct": 14.24,
+        "Adjacent_Repeat_Pct": 0.8,
+        "Half_Hallucinations": 0,
+        "Dedup_300s_Leak_Count": 0,
+        "Dedup_300s_Leak_Pct": 0.0
+      }
+    }
+  },
+  "recommended_v3_final_config": {
+    "window_30s": [
+      15.0,
+      15.0
+    ],
+    "stage1_fn_mask": true,
+    "prompt_mode": "P3_clock_a2_prev",
+    "best_screening_tag": "E3_clock_softA1_A2chain_prev45s",
+    "gapfill_mode": "GF1_V3_7class_cluster_30s"
+  }
+}
