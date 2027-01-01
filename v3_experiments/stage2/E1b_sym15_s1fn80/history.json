@@ -1,0 +1,9 @@
+{
+  "run_tag": "E1b_sym15_s1fn80",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.657
+    }
+  ]
+}
