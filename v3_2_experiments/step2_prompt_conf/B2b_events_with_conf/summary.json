@@ -1,0 +1,236 @@
+{
+  "run_tag": "B2b_events_with_conf",
+  "prompt_mode": "B2b_with_conf",
+  "use_qformer_bank": false,
+  "best_epoch": 9,
+  "best_oracle": {
+    "Bleu_1": 0.2931,
+    "Bleu_4": 0.0812,
+    "METEOR": 0.2445,
+    "ROUGE_L": 0.2622,
+    "CIDEr": 0.3716,
+    "Distinct_1": 0.0049,
+    "Distinct_2": 0.0137,
+    "Max_Rep_Rate": 0.0841,
+    "Unique_Captions": 366,
+    "Trunc_Rate": 0.0004,
+    "Avg_Words": 19.85,
+    "Injury_Scare_Count": 90,
+    "Injury_Scare_Pct": 1.26,
+    "Distinct_2_per_match": 0.3361,
+    "Within_Match_Dup_Pct": 44.15,
+    "Adjacent_Repeat_Pct": 11.49,
+    "True_Half_Hallucinations": 88,
+    "Dedup_300s_Leak_Count": 2229,
+    "Dedup_300s_Leak_Pct": 31.16
+  },
+  "e2e_valid_D1": {
+    "decode_mode": "D1",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3843,
+        "Bleu_2": 0.3145,
+        "Bleu_3": 0.2729,
+        "Bleu_4": 0.2418,
+        "METEOR": 0.2385,
+        "ROUGE_L": 0.3382,
+        "CIDEr": 0.362,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {},
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0039,
+      "Distinct_2": 0.011,
+      "Max_Rep_Rate": 0.0446,
+      "Unique_Captions": 383,
+      "Trunc_Rate": 0.0006,
+      "Avg_Words": 20.68,
+      "Injury_Scare_Count": 65,
+      "Injury_Scare_Pct": 0.76,
+      "Distinct_2_per_match": 0.29,
+      "Within_Match_Dup_Pct": 46.34,
+      "Adjacent_Repeat_Pct": 11.21,
+      "True_Half_Hallucinations": 97,
+      "Dedup_300s_Leak_Count": 2938,
+      "Dedup_300s_Leak_Pct": 34.23
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 53.64
+  },
+  "e2e_valid_D2_clean": {
+    "decode_mode": "D2_clean",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.38,
+        "Bleu_2": 0.311,
+        "Bleu_3": 0.27,
+        "Bleu_4": 0.2394,
+        "METEOR": 0.2357,
+        "ROUGE_L": 0.3337,
+        "CIDEr": 0.3633,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {
+        "Bleu_1": 0.1211,
+        "Bleu_2": 0.0996,
+        "Bleu_3": 0.0863,
+        "Bleu_4": 0.0762,
+        "METEOR": 0.1544,
+        "ROUGE_L": 0.1049,
+        "CIDEr": 0.2499,
+        "Recall": 0.2737,
+        "Precision": 0.2302
+      },
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0047,
+      "Distinct_2": 0.0137,
+      "Max_Rep_Rate": 0.0397,
+      "Unique_Captions": 524,
+      "Trunc_Rate": 0.0034,
+      "Avg_Words": 20.89,
+      "Injury_Scare_Count": 28,
+      "Injury_Scare_Pct": 0.33,
+      "Distinct_2_per_match": 0.3537,
+      "Within_Match_Dup_Pct": 34.38,
+      "Adjacent_Repeat_Pct": 4.83,
+      "True_Half_Hallucinations": 83,
+      "Dedup_300s_Leak_Count": 1563,
+      "Dedup_300s_Leak_Pct": 18.21
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 146.33
+  },
+  "train_sec": 3151.7,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8476
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.754
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5521
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4589
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4011
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.365
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3391,
+      "val_oracle": {
+        "Bleu_1": 0.288,
+        "Bleu_4": 0.0785,
+        "METEOR": 0.2422,
+        "ROUGE_L": 0.2587,
+        "CIDEr": 0.3561,
+        "Distinct_1": 0.0044,
+        "Distinct_2": 0.0114,
+        "Max_Rep_Rate": 0.0561,
+        "Unique_Captions": 278,
+        "Trunc_Rate": 0.0043,
+        "Avg_Words": 19.88,
+        "Injury_Scare_Count": 143,
+        "Injury_Scare_Pct": 2.0,
+        "Distinct_2_per_match": 0.3134,
+        "Within_Match_Dup_Pct": 47.07,
+        "Adjacent_Repeat_Pct": 11.09,
+        "True_Half_Hallucinations": 122,
+        "Dedup_300s_Leak_Count": 2195,
+        "Dedup_300s_Leak_Pct": 30.68
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3211,
+      "val_oracle": {
+        "Bleu_1": 0.2972,
+        "Bleu_4": 0.0796,
+        "METEOR": 0.2449,
+        "ROUGE_L": 0.2607,
+        "CIDEr": 0.3397,
+        "Distinct_1": 0.0046,
+        "Distinct_2": 0.0121,
+        "Max_Rep_Rate": 0.0746,
+        "Unique_Captions": 312,
+        "Trunc_Rate": 0.0003,
+        "Avg_Words": 20.37,
+        "Injury_Scare_Count": 98,
+        "Injury_Scare_Pct": 1.37,
+        "Distinct_2_per_match": 0.3041,
+        "Within_Match_Dup_Pct": 47.91,
+        "Adjacent_Repeat_Pct": 12.74,
+        "True_Half_Hallucinations": 87,
+        "Dedup_300s_Leak_Count": 2362,
+        "Dedup_300s_Leak_Pct": 33.02
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3103,
+      "val_oracle": {
+        "Bleu_1": 0.2931,
+        "Bleu_4": 0.0812,
+        "METEOR": 0.2445,
+        "ROUGE_L": 0.2622,
+        "CIDEr": 0.3716,
+        "Distinct_1": 0.0049,
+        "Distinct_2": 0.0137,
+        "Max_Rep_Rate": 0.0841,
+        "Unique_Captions": 366,
+        "Trunc_Rate": 0.0004,
+        "Avg_Words": 19.85,
+        "Injury_Scare_Count": 90,
+        "Injury_Scare_Pct": 1.26,
+        "Distinct_2_per_match": 0.3361,
+        "Within_Match_Dup_Pct": 44.15,
+        "Adjacent_Repeat_Pct": 11.49,
+        "True_Half_Hallucinations": 88,
+        "Dedup_300s_Leak_Count": 2229,
+        "Dedup_300s_Leak_Pct": 31.16
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3047,
+      "val_oracle": {
+        "Bleu_1": 0.2928,
+        "Bleu_4": 0.081,
+        "METEOR": 0.2442,
+        "ROUGE_L": 0.2604,
+        "CIDEr": 0.3696,
+        "Distinct_1": 0.0051,
+        "Distinct_2": 0.0143,
+        "Max_Rep_Rate": 0.0684,
+        "Unique_Captions": 375,
+        "Trunc_Rate": 0.0006,
+        "Avg_Words": 20.04,
+        "Injury_Scare_Count": 107,
+        "Injury_Scare_Pct": 1.5,
+        "Distinct_2_per_match": 0.3374,
+        "Within_Match_Dup_Pct": 43.51,
+        "Adjacent_Repeat_Pct": 11.56,
+        "True_Half_Hallucinations": 103,
+        "Dedup_300s_Leak_Count": 2110,
+        "Dedup_300s_Leak_Pct": 29.49
+      }
+    }
+  ]
+}
