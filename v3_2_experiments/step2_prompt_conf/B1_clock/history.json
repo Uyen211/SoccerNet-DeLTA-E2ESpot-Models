@@ -12,6 +12,10 @@
     {
       "epoch": 3,
       "train_loss": 0.5521
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4575
     }
   ]
 }
