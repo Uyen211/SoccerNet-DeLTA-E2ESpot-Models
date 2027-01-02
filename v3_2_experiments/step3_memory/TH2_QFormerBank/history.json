@@ -10,6 +10,11 @@
       "epoch": 2,
       "train_loss": 0.7143,
       "tanh_alpha": -0.1088
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5221,
+      "tanh_alpha": -0.1536
     }
   ]
 }
