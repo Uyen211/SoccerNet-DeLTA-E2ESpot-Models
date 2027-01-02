@@ -1,0 +1,85 @@
+{
+  "note": "V3.1 E1b re-evaluated with C2_gated, True_HalfErr & no_repeat_ngram=0",
+  "e2e_D1": {
+    "decode_mode": "D1",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3851,
+        "Bleu_2": 0.3157,
+        "Bleu_3": 0.2738,
+        "Bleu_4": 0.2424,
+        "METEOR": 0.2417,
+        "ROUGE_L": 0.3409,
+        "CIDEr": 0.3766,
+        "Recall": 0.7657,
+        "Precision": 0.7165
+      },
+      "at_5s": {},
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0038,
+      "Distinct_2": 0.0097,
+      "Max_Rep_Rate": 0.0736,
+      "Unique_Captions": 291,
+      "Trunc_Rate": 0.0003,
+      "Avg_Words": 20.82,
+      "Injury_Scare_Count": 85,
+      "Injury_Scare_Pct": 1.08,
+      "Distinct_2_per_match": 0.2672,
+      "Within_Match_Dup_Pct": 49.94,
+      "Adjacent_Repeat_Pct": 9.18,
+      "True_Half_Hallucinations": 60,
+      "Dedup_300s_Leak_Count": 2863,
+      "Dedup_300s_Leak_Pct": 36.4
+    },
+    "n_predictions": 7865,
+    "infer_sec_total": 46.17
+  },
+  "e2e_D2_clean": {
+    "decode_mode": "D2_clean",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3742,
+        "Bleu_2": 0.3049,
+        "Bleu_3": 0.2636,
+        "Bleu_4": 0.233,
+        "METEOR": 0.2399,
+        "ROUGE_L": 0.3342,
+        "CIDEr": 0.378,
+        "Recall": 0.7657,
+        "Precision": 0.7165
+      },
+      "at_5s": {
+        "Bleu_1": 0.1204,
+        "Bleu_2": 0.0985,
+        "Bleu_3": 0.085,
+        "Bleu_4": 0.0748,
+        "METEOR": 0.156,
+        "ROUGE_L": 0.1058,
+        "CIDEr": 0.2634,
+        "Recall": 0.2611,
+        "Precision": 0.2294
+      },
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0043,
+      "Distinct_2": 0.0118,
+      "Max_Rep_Rate": 0.0614,
+      "Unique_Captions": 381,
+      "Trunc_Rate": 0.0,
+      "Avg_Words": 21.89,
+      "Injury_Scare_Count": 33,
+      "Injury_Scare_Pct": 0.42,
+      "Distinct_2_per_match": 0.3093,
+      "Within_Match_Dup_Pct": 44.16,
+      "Adjacent_Repeat_Pct": 7.6,
+      "True_Half_Hallucinations": 55,
+      "Dedup_300s_Leak_Count": 2358,
+      "Dedup_300s_Leak_Pct": 29.98
+    },
+    "n_predictions": 7865,
+    "infer_sec_total": 122.35
+  }
+}
