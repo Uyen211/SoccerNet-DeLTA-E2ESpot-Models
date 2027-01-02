@@ -1,0 +1,9 @@
+{
+  "run_tag": "B1_clock",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8517
+    }
+  ]
+}
