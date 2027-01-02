@@ -1,0 +1,236 @@
+{
+  "run_tag": "B2a_events_no_conf",
+  "prompt_mode": "B2a_no_conf",
+  "use_qformer_bank": false,
+  "best_epoch": 9,
+  "best_oracle": {
+    "Bleu_1": 0.2853,
+    "Bleu_4": 0.079,
+    "METEOR": 0.2437,
+    "ROUGE_L": 0.2623,
+    "CIDEr": 0.3883,
+    "Distinct_1": 0.0051,
+    "Distinct_2": 0.0139,
+    "Max_Rep_Rate": 0.0745,
+    "Unique_Captions": 339,
+    "Trunc_Rate": 0.0003,
+    "Avg_Words": 19.18,
+    "Injury_Scare_Count": 75,
+    "Injury_Scare_Pct": 1.05,
+    "Distinct_2_per_match": 0.341,
+    "Within_Match_Dup_Pct": 45.15,
+    "Adjacent_Repeat_Pct": 11.55,
+    "True_Half_Hallucinations": 80,
+    "Dedup_300s_Leak_Count": 2139,
+    "Dedup_300s_Leak_Pct": 29.9
+  },
+  "e2e_valid_D1": {
+    "decode_mode": "D1",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3885,
+        "Bleu_2": 0.319,
+        "Bleu_3": 0.2777,
+        "Bleu_4": 0.2467,
+        "METEOR": 0.2374,
+        "ROUGE_L": 0.3397,
+        "CIDEr": 0.3745,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {},
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0041,
+      "Distinct_2": 0.0113,
+      "Max_Rep_Rate": 0.0654,
+      "Unique_Captions": 383,
+      "Trunc_Rate": 0.0012,
+      "Avg_Words": 20.09,
+      "Injury_Scare_Count": 62,
+      "Injury_Scare_Pct": 0.72,
+      "Distinct_2_per_match": 0.2958,
+      "Within_Match_Dup_Pct": 47.65,
+      "Adjacent_Repeat_Pct": 11.3,
+      "True_Half_Hallucinations": 80,
+      "Dedup_300s_Leak_Count": 2892,
+      "Dedup_300s_Leak_Pct": 33.69
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 52.23
+  },
+  "e2e_valid_D2_clean": {
+    "decode_mode": "D2_clean",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3799,
+        "Bleu_2": 0.3106,
+        "Bleu_3": 0.2698,
+        "Bleu_4": 0.2394,
+        "METEOR": 0.2348,
+        "ROUGE_L": 0.3332,
+        "CIDEr": 0.3587,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {
+        "Bleu_1": 0.1213,
+        "Bleu_2": 0.0994,
+        "Bleu_3": 0.0861,
+        "Bleu_4": 0.076,
+        "METEOR": 0.1537,
+        "ROUGE_L": 0.1041,
+        "CIDEr": 0.2469,
+        "Recall": 0.2737,
+        "Precision": 0.2302
+      },
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0047,
+      "Distinct_2": 0.0137,
+      "Max_Rep_Rate": 0.0551,
+      "Unique_Captions": 504,
+      "Trunc_Rate": 0.0033,
+      "Avg_Words": 20.71,
+      "Injury_Scare_Count": 44,
+      "Injury_Scare_Pct": 0.51,
+      "Distinct_2_per_match": 0.3521,
+      "Within_Match_Dup_Pct": 36.64,
+      "Adjacent_Repeat_Pct": 4.78,
+      "True_Half_Hallucinations": 71,
+      "Dedup_300s_Leak_Count": 1580,
+      "Dedup_300s_Leak_Pct": 18.41
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 142.09
+  },
+  "train_sec": 2779.5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8531
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7543
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5532
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4585
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4001
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3641
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3382,
+      "val_oracle": {
+        "Bleu_1": 0.2778,
+        "Bleu_4": 0.0769,
+        "METEOR": 0.24,
+        "ROUGE_L": 0.2587,
+        "CIDEr": 0.3705,
+        "Distinct_1": 0.0044,
+        "Distinct_2": 0.0111,
+        "Max_Rep_Rate": 0.0797,
+        "Unique_Captions": 253,
+        "Trunc_Rate": 0.0007,
+        "Avg_Words": 18.81,
+        "Injury_Scare_Count": 110,
+        "Injury_Scare_Pct": 1.54,
+        "Distinct_2_per_match": 0.3247,
+        "Within_Match_Dup_Pct": 47.38,
+        "Adjacent_Repeat_Pct": 11.55,
+        "True_Half_Hallucinations": 111,
+        "Dedup_300s_Leak_Count": 2274,
+        "Dedup_300s_Leak_Pct": 31.79
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3215,
+      "val_oracle": {
+        "Bleu_1": 0.2862,
+        "Bleu_4": 0.0792,
+        "METEOR": 0.2427,
+        "ROUGE_L": 0.2611,
+        "CIDEr": 0.3803,
+        "Distinct_1": 0.0048,
+        "Distinct_2": 0.0126,
+        "Max_Rep_Rate": 0.0713,
+        "Unique_Captions": 311,
+        "Trunc_Rate": 0.0,
+        "Avg_Words": 19.15,
+        "Injury_Scare_Count": 104,
+        "Injury_Scare_Pct": 1.45,
+        "Distinct_2_per_match": 0.3279,
+        "Within_Match_Dup_Pct": 47.04,
+        "Adjacent_Repeat_Pct": 11.53,
+        "True_Half_Hallucinations": 115,
+        "Dedup_300s_Leak_Count": 2246,
+        "Dedup_300s_Leak_Pct": 31.4
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3105,
+      "val_oracle": {
+        "Bleu_1": 0.2853,
+        "Bleu_4": 0.079,
+        "METEOR": 0.2437,
+        "ROUGE_L": 0.2623,
+        "CIDEr": 0.3883,
+        "Distinct_1": 0.0051,
+        "Distinct_2": 0.0139,
+        "Max_Rep_Rate": 0.0745,
+        "Unique_Captions": 339,
+        "Trunc_Rate": 0.0003,
+        "Avg_Words": 19.18,
+        "Injury_Scare_Count": 75,
+        "Injury_Scare_Pct": 1.05,
+        "Distinct_2_per_match": 0.341,
+        "Within_Match_Dup_Pct": 45.15,
+        "Adjacent_Repeat_Pct": 11.55,
+        "True_Half_Hallucinations": 80,
+        "Dedup_300s_Leak_Count": 2139,
+        "Dedup_300s_Leak_Pct": 29.9
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3045,
+      "val_oracle": {
+        "Bleu_1": 0.2862,
+        "Bleu_4": 0.0792,
+        "METEOR": 0.2436,
+        "ROUGE_L": 0.26,
+        "CIDEr": 0.3858,
+        "Distinct_1": 0.0053,
+        "Distinct_2": 0.0146,
+        "Max_Rep_Rate": 0.0555,
+        "Unique_Captions": 374,
+        "Trunc_Rate": 0.0,
+        "Avg_Words": 19.43,
+        "Injury_Scare_Count": 102,
+        "Injury_Scare_Pct": 1.43,
+        "Distinct_2_per_match": 0.3462,
+        "Within_Match_Dup_Pct": 42.87,
+        "Adjacent_Repeat_Pct": 11.14,
+        "True_Half_Hallucinations": 92,
+        "Dedup_300s_Leak_Count": 2111,
+        "Dedup_300s_Leak_Pct": 29.51
+      }
+    }
+  ]
+}
