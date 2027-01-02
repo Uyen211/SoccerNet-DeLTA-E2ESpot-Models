@@ -1,0 +1,9 @@
+{
+  "run_tag": "B2b_events_with_conf",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8476
+    }
+  ]
+}
