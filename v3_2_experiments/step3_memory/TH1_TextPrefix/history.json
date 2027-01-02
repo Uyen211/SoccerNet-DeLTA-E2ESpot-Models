@@ -74,6 +74,31 @@
         "Dedup_300s_Leak_Count": 2027,
         "Dedup_300s_Leak_Pct": 28.33
       }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3103,
+      "val_oracle": {
+        "Bleu_1": 0.2903,
+        "Bleu_4": 0.0819,
+        "METEOR": 0.2446,
+        "ROUGE_L": 0.2618,
+        "CIDEr": 0.3916,
+        "Distinct_1": 0.0056,
+        "Distinct_2": 0.016,
+        "Max_Rep_Rate": 0.0675,
+        "Unique_Captions": 441,
+        "Trunc_Rate": 0.0025,
+        "Avg_Words": 19.62,
+        "Injury_Scare_Count": 91,
+        "Injury_Scare_Pct": 1.27,
+        "Distinct_2_per_match": 0.3525,
+        "Within_Match_Dup_Pct": 41.2,
+        "Adjacent_Repeat_Pct": 8.05,
+        "True_Half_Hallucinations": 51,
+        "Dedup_300s_Leak_Count": 1929,
+        "Dedup_300s_Leak_Pct": 26.96
+      }
     }
   ]
 }
