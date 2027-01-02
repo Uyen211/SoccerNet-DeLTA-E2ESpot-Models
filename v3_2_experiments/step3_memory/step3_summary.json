@@ -1,0 +1,24 @@
+{
+  "th3_triggered": false,
+  "final_winner_tag": "B2b_events_with_conf",
+  "final_winner_mode": "B2b_with_conf",
+  "final_winner_use_qbank": false,
+  "comparison": {
+    "TH1_TextPrefix": {
+      "Oracle_CIDEr": 0.3937,
+      "D2clean_E2E_CIDEr30": 0.354,
+      "D2clean_SODA_c": 0.0,
+      "Within_Match_Dup_Pct": 30.8,
+      "Adjacent_Repeat_Pct": 2.9,
+      "True_HalfErr": 72
+    },
+    "TH2_QFormerBank": {
+      "Oracle_CIDEr": 0.3978,
+      "D2clean_E2E_CIDEr30": 0.3448,
+      "D2clean_SODA_c": 0.0,
+      "Within_Match_Dup_Pct": 31.94,
+      "Adjacent_Repeat_Pct": 2.96,
+      "True_HalfErr": 93
+    }
+  }
+}
