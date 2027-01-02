@@ -8,6 +8,10 @@
     {
       "epoch": 2,
       "train_loss": 0.7575
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5552
     }
   ]
 }
