@@ -1,0 +1,13 @@
+{
+  "version": "V3.2",
+  "sn_caption_splits": {
+    "train": 281,
+    "valid": 92,
+    "test_locked": 98
+  },
+  "cross_split_mismatch_count": 0,
+  "train_valid_missing_files": 0,
+  "feature_dim_verified": 736,
+  "fps_e2e": 2.0833333333333335,
+  "test_set_locked": true
+}
