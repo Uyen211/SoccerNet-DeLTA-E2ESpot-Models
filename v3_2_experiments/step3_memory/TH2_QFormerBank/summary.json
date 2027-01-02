@@ -1,0 +1,246 @@
+{
+  "run_tag": "TH2_QFormerBank",
+  "prompt_mode": "B2b_with_conf",
+  "use_qformer_bank": true,
+  "best_epoch": 9,
+  "best_oracle": {
+    "Bleu_1": 0.293,
+    "Bleu_4": 0.0825,
+    "METEOR": 0.2454,
+    "ROUGE_L": 0.2622,
+    "CIDEr": 0.3978,
+    "Distinct_1": 0.0057,
+    "Distinct_2": 0.0166,
+    "Max_Rep_Rate": 0.0454,
+    "Unique_Captions": 441,
+    "Trunc_Rate": 0.0018,
+    "Avg_Words": 19.94,
+    "Injury_Scare_Count": 91,
+    "Injury_Scare_Pct": 1.27,
+    "Distinct_2_per_match": 0.3628,
+    "Within_Match_Dup_Pct": 39.65,
+    "Adjacent_Repeat_Pct": 8.58,
+    "True_Half_Hallucinations": 85,
+    "Dedup_300s_Leak_Count": 1855,
+    "Dedup_300s_Leak_Pct": 25.93
+  },
+  "e2e_valid_D1": {
+    "decode_mode": "D1",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3811,
+        "Bleu_2": 0.3121,
+        "Bleu_3": 0.2707,
+        "Bleu_4": 0.2399,
+        "METEOR": 0.2366,
+        "ROUGE_L": 0.3359,
+        "CIDEr": 0.3606,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {},
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0046,
+      "Distinct_2": 0.013,
+      "Max_Rep_Rate": 0.0536,
+      "Unique_Captions": 459,
+      "Trunc_Rate": 0.0023,
+      "Avg_Words": 20.69,
+      "Injury_Scare_Count": 74,
+      "Injury_Scare_Pct": 0.86,
+      "Distinct_2_per_match": 0.3213,
+      "Within_Match_Dup_Pct": 42.19,
+      "Adjacent_Repeat_Pct": 8.87,
+      "True_Half_Hallucinations": 121,
+      "Dedup_300s_Leak_Count": 2570,
+      "Dedup_300s_Leak_Pct": 29.94
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 97.65
+  },
+  "e2e_valid_D2_clean": {
+    "decode_mode": "D2_clean",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3746,
+        "Bleu_2": 0.3063,
+        "Bleu_3": 0.266,
+        "Bleu_4": 0.2359,
+        "METEOR": 0.2333,
+        "ROUGE_L": 0.33,
+        "CIDEr": 0.3448,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {
+        "Bleu_1": 0.1194,
+        "Bleu_2": 0.0981,
+        "Bleu_3": 0.085,
+        "Bleu_4": 0.075,
+        "METEOR": 0.1526,
+        "ROUGE_L": 0.1042,
+        "CIDEr": 0.253,
+        "Recall": 0.2737,
+        "Precision": 0.2302
+      },
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0051,
+      "Distinct_2": 0.0155,
+      "Max_Rep_Rate": 0.0364,
+      "Unique_Captions": 571,
+      "Trunc_Rate": 0.0029,
+      "Avg_Words": 20.98,
+      "Injury_Scare_Count": 31,
+      "Injury_Scare_Pct": 0.36,
+      "Distinct_2_per_match": 0.3838,
+      "Within_Match_Dup_Pct": 31.94,
+      "Adjacent_Repeat_Pct": 2.96,
+      "True_Half_Hallucinations": 93,
+      "Dedup_300s_Leak_Count": 1236,
+      "Dedup_300s_Leak_Pct": 14.4
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 213.26
+  },
+  "train_sec": 4012.1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.7497,
+      "tanh_alpha": -0.0613
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7143,
+      "tanh_alpha": -0.1088
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5221,
+      "tanh_alpha": -0.1536
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4315,
+      "tanh_alpha": -0.1724
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3786,
+      "tanh_alpha": -0.2008
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3427,
+      "tanh_alpha": -0.2156
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3176,
+      "tanh_alpha": -0.2205,
+      "val_oracle": {
+        "Bleu_1": 0.3005,
+        "Bleu_4": 0.0797,
+        "METEOR": 0.2449,
+        "ROUGE_L": 0.2627,
+        "CIDEr": 0.3523,
+        "Distinct_1": 0.0041,
+        "Distinct_2": 0.0107,
+        "Max_Rep_Rate": 0.079,
+        "Unique_Captions": 282,
+        "Trunc_Rate": 0.0018,
+        "Avg_Words": 20.81,
+        "Injury_Scare_Count": 59,
+        "Injury_Scare_Pct": 0.82,
+        "Distinct_2_per_match": 0.298,
+        "Within_Match_Dup_Pct": 48.68,
+        "Adjacent_Repeat_Pct": 11.62,
+        "True_Half_Hallucinations": 145,
+        "Dedup_300s_Leak_Count": 2358,
+        "Dedup_300s_Leak_Pct": 32.96
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3006,
+      "tanh_alpha": -0.2217,
+      "val_oracle": {
+        "Bleu_1": 0.291,
+        "Bleu_4": 0.0816,
+        "METEOR": 0.2448,
+        "ROUGE_L": 0.2606,
+        "CIDEr": 0.381,
+        "Distinct_1": 0.0051,
+        "Distinct_2": 0.0135,
+        "Max_Rep_Rate": 0.067,
+        "Unique_Captions": 345,
+        "Trunc_Rate": 0.0003,
+        "Avg_Words": 19.79,
+        "Injury_Scare_Count": 135,
+        "Injury_Scare_Pct": 1.89,
+        "Distinct_2_per_match": 0.3401,
+        "Within_Match_Dup_Pct": 43.75,
+        "Adjacent_Repeat_Pct": 8.93,
+        "True_Half_Hallucinations": 82,
+        "Dedup_300s_Leak_Count": 1946,
+        "Dedup_300s_Leak_Pct": 27.2
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2892,
+      "tanh_alpha": -0.2211,
+      "val_oracle": {
+        "Bleu_1": 0.293,
+        "Bleu_4": 0.0825,
+        "METEOR": 0.2454,
+        "ROUGE_L": 0.2622,
+        "CIDEr": 0.3978,
+        "Distinct_1": 0.0057,
+        "Distinct_2": 0.0166,
+        "Max_Rep_Rate": 0.0454,
+        "Unique_Captions": 441,
+        "Trunc_Rate": 0.0018,
+        "Avg_Words": 19.94,
+        "Injury_Scare_Count": 91,
+        "Injury_Scare_Pct": 1.27,
+        "Distinct_2_per_match": 0.3628,
+        "Within_Match_Dup_Pct": 39.65,
+        "Adjacent_Repeat_Pct": 8.58,
+        "True_Half_Hallucinations": 85,
+        "Dedup_300s_Leak_Count": 1855,
+        "Dedup_300s_Leak_Pct": 25.93
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.283,
+      "tanh_alpha": -0.2217,
+      "val_oracle": {
+        "Bleu_1": 0.2913,
+        "Bleu_4": 0.0803,
+        "METEOR": 0.2447,
+        "ROUGE_L": 0.2611,
+        "CIDEr": 0.3815,
+        "Distinct_1": 0.0059,
+        "Distinct_2": 0.0172,
+        "Max_Rep_Rate": 0.0586,
+        "Unique_Captions": 464,
+        "Trunc_Rate": 0.0013,
+        "Avg_Words": 19.83,
+        "Injury_Scare_Count": 104,
+        "Injury_Scare_Pct": 1.45,
+        "Distinct_2_per_match": 0.3675,
+        "Within_Match_Dup_Pct": 39.23,
+        "Adjacent_Repeat_Pct": 8.16,
+        "True_Half_Hallucinations": 100,
+        "Dedup_300s_Leak_Count": 1933,
+        "Dedup_300s_Leak_Pct": 27.02
+      }
+    }
+  ]
+}
