@@ -1,0 +1,236 @@
+{
+  "run_tag": "B1_clock",
+  "prompt_mode": "B1_clock",
+  "use_qformer_bank": false,
+  "best_epoch": 9,
+  "best_oracle": {
+    "Bleu_1": 0.2882,
+    "Bleu_4": 0.0808,
+    "METEOR": 0.2443,
+    "ROUGE_L": 0.2645,
+    "CIDEr": 0.3927,
+    "Distinct_1": 0.0048,
+    "Distinct_2": 0.0129,
+    "Max_Rep_Rate": 0.08,
+    "Unique_Captions": 319,
+    "Trunc_Rate": 0.0,
+    "Avg_Words": 19.39,
+    "Injury_Scare_Count": 69,
+    "Injury_Scare_Pct": 0.96,
+    "Distinct_2_per_match": 0.331,
+    "Within_Match_Dup_Pct": 45.37,
+    "Adjacent_Repeat_Pct": 11.46,
+    "True_Half_Hallucinations": 68,
+    "Dedup_300s_Leak_Count": 2229,
+    "Dedup_300s_Leak_Pct": 31.16
+  },
+  "e2e_valid_D1": {
+    "decode_mode": "D1",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3903,
+        "Bleu_2": 0.3205,
+        "Bleu_3": 0.279,
+        "Bleu_4": 0.2478,
+        "METEOR": 0.2387,
+        "ROUGE_L": 0.3404,
+        "CIDEr": 0.3694,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {},
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0038,
+      "Distinct_2": 0.0104,
+      "Max_Rep_Rate": 0.0557,
+      "Unique_Captions": 350,
+      "Trunc_Rate": 0.0002,
+      "Avg_Words": 20.06,
+      "Injury_Scare_Count": 80,
+      "Injury_Scare_Pct": 0.93,
+      "Distinct_2_per_match": 0.2912,
+      "Within_Match_Dup_Pct": 47.95,
+      "Adjacent_Repeat_Pct": 10.67,
+      "True_Half_Hallucinations": 66,
+      "Dedup_300s_Leak_Count": 2824,
+      "Dedup_300s_Leak_Pct": 32.9
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 50.25
+  },
+  "e2e_valid_D2_clean": {
+    "decode_mode": "D2_clean",
+    "dvc": {
+      "at_30s": {
+        "Bleu_1": 0.3792,
+        "Bleu_2": 0.3106,
+        "Bleu_3": 0.2701,
+        "Bleu_4": 0.2398,
+        "METEOR": 0.2344,
+        "ROUGE_L": 0.3325,
+        "CIDEr": 0.3511,
+        "Recall": 0.7669,
+        "Precision": 0.7207
+      },
+      "at_5s": {
+        "Bleu_1": 0.1211,
+        "Bleu_2": 0.0997,
+        "Bleu_3": 0.0866,
+        "Bleu_4": 0.0766,
+        "METEOR": 0.1536,
+        "ROUGE_L": 0.1045,
+        "CIDEr": 0.2498,
+        "Recall": 0.2737,
+        "Precision": 0.2302
+      },
+      "SODA": {}
+    },
+    "quality": {
+      "Distinct_1": 0.0043,
+      "Distinct_2": 0.0124,
+      "Max_Rep_Rate": 0.0627,
+      "Unique_Captions": 476,
+      "Trunc_Rate": 0.0005,
+      "Avg_Words": 20.79,
+      "Injury_Scare_Count": 49,
+      "Injury_Scare_Pct": 0.57,
+      "Distinct_2_per_match": 0.3441,
+      "Within_Match_Dup_Pct": 36.96,
+      "Adjacent_Repeat_Pct": 4.72,
+      "True_Half_Hallucinations": 58,
+      "Dedup_300s_Leak_Count": 1617,
+      "Dedup_300s_Leak_Pct": 18.84
+    },
+    "n_predictions": 8583,
+    "infer_sec_total": 134.47
+  },
+  "train_sec": 2772.3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8517
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.7536
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5521
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4575
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4009
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3644
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3384,
+      "val_oracle": {
+        "Bleu_1": 0.2788,
+        "Bleu_4": 0.0751,
+        "METEOR": 0.2413,
+        "ROUGE_L": 0.2608,
+        "CIDEr": 0.3619,
+        "Distinct_1": 0.0045,
+        "Distinct_2": 0.0116,
+        "Max_Rep_Rate": 0.0955,
+        "Unique_Captions": 260,
+        "Trunc_Rate": 0.0008,
+        "Avg_Words": 18.79,
+        "Injury_Scare_Count": 122,
+        "Injury_Scare_Pct": 1.71,
+        "Distinct_2_per_match": 0.3288,
+        "Within_Match_Dup_Pct": 45.12,
+        "Adjacent_Repeat_Pct": 11.31,
+        "True_Half_Hallucinations": 98,
+        "Dedup_300s_Leak_Count": 2258,
+        "Dedup_300s_Leak_Pct": 31.56
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3217,
+      "val_oracle": {
+        "Bleu_1": 0.2902,
+        "Bleu_4": 0.0809,
+        "METEOR": 0.2452,
+        "ROUGE_L": 0.2625,
+        "CIDEr": 0.3837,
+        "Distinct_1": 0.0043,
+        "Distinct_2": 0.0113,
+        "Max_Rep_Rate": 0.0801,
+        "Unique_Captions": 274,
+        "Trunc_Rate": 0.0001,
+        "Avg_Words": 19.65,
+        "Injury_Scare_Count": 106,
+        "Injury_Scare_Pct": 1.48,
+        "Distinct_2_per_match": 0.2972,
+        "Within_Match_Dup_Pct": 50.59,
+        "Adjacent_Repeat_Pct": 12.04,
+        "True_Half_Hallucinations": 93,
+        "Dedup_300s_Leak_Count": 2574,
+        "Dedup_300s_Leak_Pct": 35.98
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.311,
+      "val_oracle": {
+        "Bleu_1": 0.2882,
+        "Bleu_4": 0.0808,
+        "METEOR": 0.2443,
+        "ROUGE_L": 0.2645,
+        "CIDEr": 0.3927,
+        "Distinct_1": 0.0048,
+        "Distinct_2": 0.0129,
+        "Max_Rep_Rate": 0.08,
+        "Unique_Captions": 319,
+        "Trunc_Rate": 0.0,
+        "Avg_Words": 19.39,
+        "Injury_Scare_Count": 69,
+        "Injury_Scare_Pct": 0.96,
+        "Distinct_2_per_match": 0.331,
+        "Within_Match_Dup_Pct": 45.37,
+        "Adjacent_Repeat_Pct": 11.46,
+        "True_Half_Hallucinations": 68,
+        "Dedup_300s_Leak_Count": 2229,
+        "Dedup_300s_Leak_Pct": 31.16
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3053,
+      "val_oracle": {
+        "Bleu_1": 0.2874,
+        "Bleu_4": 0.0817,
+        "METEOR": 0.2449,
+        "ROUGE_L": 0.263,
+        "CIDEr": 0.3907,
+        "Distinct_1": 0.0049,
+        "Distinct_2": 0.0131,
+        "Max_Rep_Rate": 0.052,
+        "Unique_Captions": 325,
+        "Trunc_Rate": 0.0001,
+        "Avg_Words": 19.18,
+        "Injury_Scare_Count": 119,
+        "Injury_Scare_Pct": 1.66,
+        "Distinct_2_per_match": 0.3337,
+        "Within_Match_Dup_Pct": 43.53,
+        "Adjacent_Repeat_Pct": 10.9,
+        "True_Half_Hallucinations": 101,
+        "Dedup_300s_Leak_Count": 2353,
+        "Dedup_300s_Leak_Pct": 32.89
+      }
+    }
+  ]
+}
