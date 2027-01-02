@@ -1,0 +1,10 @@
+{
+  "run_tag": "TH2_QFormerBank",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.7497,
+      "tanh_alpha": -0.0613
+    }
+  ]
+}
