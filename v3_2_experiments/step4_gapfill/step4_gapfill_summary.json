@@ -1,0 +1,36 @@
+{
+  "GF0_V2_fixed": {
+    "mode": "GF0_V2_fixed",
+    "min_saliency": 0.0,
+    "n_games": 92,
+    "n_major": 8583,
+    "n_filler": 19175,
+    "avg_filler_per_match": 208.42,
+    "audio_overlap_count": 458,
+    "goal_score_leak_count": 0,
+    "gt_v2_physical_grounding_pct": 18.69,
+    "filler_injury_scare_pct": 2.44,
+    "all_dedup_300s_leak_pct": 12.21,
+    "all_within_match_dup_pct": 54.52,
+    "all_adjacent_repeat_pct": 2.03,
+    "all_true_half_err": 85,
+    "sec_per_game": 13.57
+  },
+  "GF1_TopK_A2": {
+    "mode": "GF1_TopK_A2",
+    "min_saliency": 0.22,
+    "n_games": 92,
+    "n_major": 8583,
+    "n_filler": 726,
+    "avg_filler_per_match": 7.89,
+    "audio_overlap_count": 456,
+    "goal_score_leak_count": 0,
+    "gt_v2_physical_grounding_pct": 77.0,
+    "filler_injury_scare_pct": 0.0,
+    "all_dedup_300s_leak_pct": 19.31,
+    "all_within_match_dup_pct": 36.2,
+    "all_adjacent_repeat_pct": 2.38,
+    "all_true_half_err": 65,
+    "sec_per_game": 2.97
+  }
+}
