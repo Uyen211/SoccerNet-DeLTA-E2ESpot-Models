@@ -1,0 +1,80 @@
+{
+  "winner_branch_b": "B2b_events_with_conf",
+  "winner_prompt_mode": "B2b_with_conf",
+  "winner_use_qbank": false,
+  "winner_nms": {
+    "mode": "classwise",
+    "w_same": 30.0,
+    "w_cross": 0.0,
+    "thresh": 0.25,
+    "Val_a_mAP": 0.2621,
+    "Val_a_mAP_tight": 0.0443,
+    "Val_F1_30s": 0.5171,
+    "SPG": 93.29,
+    "score": 0.3386
+  },
+  "gapfill_mode": "GF1_TopK_A2",
+  "n_test_games": 98,
+  "track1_major_only_dvc": {
+    "at_30s": {
+      "Bleu_1": 0.3754,
+      "Bleu_2": 0.3074,
+      "Bleu_3": 0.267,
+      "Bleu_4": 0.2368,
+      "METEOR": 0.2356,
+      "ROUGE_L": 0.3302,
+      "CIDEr": 0.3588,
+      "Recall": 0.76,
+      "Precision": 0.7125
+    },
+    "at_5s": {
+      "Bleu_1": 0.1238,
+      "Bleu_2": 0.1016,
+      "Bleu_3": 0.0879,
+      "Bleu_4": 0.0773,
+      "METEOR": 0.1562,
+      "ROUGE_L": 0.1064,
+      "CIDEr": 0.2583,
+      "Recall": 0.2898,
+      "Precision": 0.233
+    },
+    "quality": {
+      "Distinct_1": 0.0043,
+      "Distinct_2": 0.0125,
+      "Max_Rep_Rate": 0.0397,
+      "Unique_Captions": 536,
+      "Trunc_Rate": 0.0005,
+      "Avg_Words": 20.77,
+      "Injury_Scare_Count": 48,
+      "Injury_Scare_Pct": 0.51,
+      "Distinct_2_per_match": 0.3533,
+      "Within_Match_Dup_Pct": 35.41,
+      "Adjacent_Repeat_Pct": 5.06,
+      "True_Half_Hallucinations": 61,
+      "Dedup_300s_Leak_Count": 1882,
+      "Dedup_300s_Leak_Pct": 20.04
+    },
+    "n_predictions": 9390
+  },
+  "track2_full_with_gapfill": {
+    "mode": "GF1_TopK_A2",
+    "min_saliency": 0.22,
+    "n_games": 98,
+    "n_major": 9390,
+    "n_filler": 773,
+    "avg_filler_per_match": 7.89,
+    "audio_overlap_count": 477,
+    "goal_score_leak_count": 0,
+    "gt_v2_physical_grounding_pct": 78.01,
+    "filler_injury_scare_pct": 0.13,
+    "all_dedup_300s_leak_pct": 19.47,
+    "all_within_match_dup_pct": 36.76,
+    "all_adjacent_repeat_pct": 2.26,
+    "all_true_half_err": 61,
+    "sec_per_game": 2.94
+  },
+  "release_assets": {
+    "major_only_zip": "v3_2_experiments/final_test_eval/v3_2_test_major_only_dvc.zip",
+    "full_with_gapfill_zip": "v3_2_experiments/final_test_eval/v3_2_test_full_with_gapfill.zip"
+  }
+}
